@@ -1,141 +1,22 @@
 {
   "entries": [
     {
-      "annotatedBasename": "ScannerBleEmptyPreview_Dark-bda7eeb0.a11y.png",
-      "cleanBasename": "ScannerBleEmptyPreview_Dark-bda7eeb0.png",
-      "findings": [],
-      "functionName": "ScannerBleEmptyPreview",
-      "module": "app",
-      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerBleEmptyPreview_Dark",
-      "rendersDir": "app",
-      "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
-      "variant": "pixel_7"
-    },
-    {
-      "annotatedBasename": "ScannerBleFewPreview_Dark-db8daf73.a11y.png",
-      "cleanBasename": "ScannerBleFewPreview_Dark-db8daf73.png",
+      "annotatedBasename": "DeviceStatusFailedPreview_Dark-13c58e9f.a11y.png",
+      "cleanBasename": "DeviceStatusFailedPreview_Dark-13c58e9f.png",
       "findings": [
         {
-          "boundsInScreen": "722,584,1002,710",
-          "level": "WARNING",
-          "message": "This clickable item's speakable text: \"Connect\" is identical to that of 1 other item(s).",
-          "type": "DuplicateSpeakableTextCheck",
-          "viewDescription": "android.view.View"
-        }
-      ],
-      "functionName": "ScannerBleFewPreview",
-      "module": "app",
-      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerBleFewPreview_Dark",
-      "rendersDir": "app",
-      "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
-      "variant": "pixel_7"
-    },
-    {
-      "annotatedBasename": "ScannerBleManyPreview_Dark-f10354b6.a11y.png",
-      "cleanBasename": "ScannerBleManyPreview_Dark-f10354b6.png",
-      "findings": [
-        {
-          "boundsInScreen": "722,584,1002,710",
-          "level": "WARNING",
-          "message": "This clickable item's speakable text: \"Connect\" is identical to that of 7 other item(s).",
-          "type": "DuplicateSpeakableTextCheck",
-          "viewDescription": "android.view.View"
-        }
-      ],
-      "functionName": "ScannerBleManyPreview",
-      "module": "app",
-      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerBleManyPreview_Dark",
-      "rendersDir": "app",
-      "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
-      "variant": "pixel_7"
-    },
-    {
-      "annotatedBasename": "ScannerBlePermissionPreview_Dark-277358ee.a11y.png",
-      "cleanBasename": "ScannerBlePermissionPreview_Dark-277358ee.png",
-      "findings": [],
-      "functionName": "ScannerBlePermissionPreview",
-      "module": "app",
-      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerBlePermissionPreview_Dark",
-      "rendersDir": "app",
-      "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
-      "variant": "pixel_7"
-    },
-    {
-      "annotatedBasename": "ScannerSavedEmptyPreview_Dark-8b9d6f90.a11y.png",
-      "cleanBasename": "ScannerSavedEmptyPreview_Dark-8b9d6f90.png",
-      "findings": [],
-      "functionName": "ScannerSavedEmptyPreview",
-      "module": "app",
-      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerSavedEmptyPreview_Dark",
-      "rendersDir": "app",
-      "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
-      "variant": "pixel_7"
-    },
-    {
-      "annotatedBasename": "ScannerSavedPopulatedPreview_Dark-069a8143.a11y.png",
-      "cleanBasename": "ScannerSavedPopulatedPreview_Dark-069a8143.png",
-      "findings": [
-        {
-          "boundsInScreen": "169,640,530,693",
+          "boundsInScreen": "168,260,481,307",
           "level": "INFO",
-          "message": "This non-clickable item's speakable text: \"192.168.1.10:5000\" is identical to that of 1 other item(s).",
+          "message": "This non-clickable item's speakable text: \"Connection failed\" is identical to that of 1 other item(s).",
           "type": "DuplicateSpeakableTextCheck",
           "viewDescription": "android.widget.TextView"
-        },
-        {
-          "boundsInScreen": "722,426,1002,552",
-          "level": "WARNING",
-          "message": "This clickable item's speakable text: \"Connect\" is identical to that of 1 other item(s).",
-          "type": "DuplicateSpeakableTextCheck",
-          "viewDescription": "android.view.View"
         }
       ],
-      "functionName": "ScannerSavedPopulatedPreview",
+      "functionName": "DeviceStatusFailedPreview",
       "module": "app",
-      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerSavedPopulatedPreview_Dark",
+      "previewId": "ee.schimke.meshcore.app.ui.DeviceScreenPreviewsKt.DeviceStatusFailedPreview_Dark",
       "rendersDir": "app",
-      "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
-      "variant": "pixel_7"
-    },
-    {
-      "annotatedBasename": "ScannerTcpPreview_Dark-da4f6831.a11y.png",
-      "cleanBasename": "ScannerTcpPreview_Dark-da4f6831.png",
-      "findings": [],
-      "functionName": "ScannerTcpPreview",
-      "module": "app",
-      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerTcpPreview_Dark",
-      "rendersDir": "app",
-      "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
-      "variant": "pixel_7"
-    },
-    {
-      "annotatedBasename": "ScannerUsbEmptyPreview_Dark-52906539.a11y.png",
-      "cleanBasename": "ScannerUsbEmptyPreview_Dark-52906539.png",
-      "findings": [],
-      "functionName": "ScannerUsbEmptyPreview",
-      "module": "app",
-      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerUsbEmptyPreview_Dark",
-      "rendersDir": "app",
-      "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
-      "variant": "pixel_7"
-    },
-    {
-      "annotatedBasename": "ScannerUsbFewPreview_Dark-2d478b60.a11y.png",
-      "cleanBasename": "ScannerUsbFewPreview_Dark-2d478b60.png",
-      "findings": [
-        {
-          "boundsInScreen": "722,494,1002,620",
-          "level": "WARNING",
-          "message": "This clickable item's speakable text: \"Connect\" is identical to that of 1 other item(s).",
-          "type": "DuplicateSpeakableTextCheck",
-          "viewDescription": "android.view.View"
-        }
-      ],
-      "functionName": "ScannerUsbFewPreview",
-      "module": "app",
-      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerUsbFewPreview_Dark",
-      "rendersDir": "app",
-      "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
+      "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/DeviceScreenPreviews.kt",
       "variant": "pixel_7"
     }
   ],
@@ -339,14 +220,6 @@
     },
     {
       "module": "app",
-      "previewId": "ee.schimke.meshcore.app.ui.DeviceScreenPreviewsKt.DeviceStatusFailedPreview_Dark"
-    },
-    {
-      "module": "app",
-      "previewId": "ee.schimke.meshcore.app.ui.DeviceScreenPreviewsKt.DeviceStatusFailedPreview_Light"
-    },
-    {
-      "module": "app",
       "previewId": "ee.schimke.meshcore.app.ui.PlayStoreBrandPreviewsKt.PlayStoreFeature_Play Store \u2014 feature graphic (1024x500)"
     },
     {
@@ -392,6 +265,78 @@
     {
       "module": "app",
       "previewId": "ee.schimke.meshcore.app.ui.SavedDevicesPanelKt.SavedDevicesPopulatedPreview_Light"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerBleEmptyPreview_Dark"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerBleEmptyPreview_Light"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerBleFewPreview_Dark"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerBleFewPreview_Light"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerBleManyPreview_Dark"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerBleManyPreview_Light"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerBlePermissionPreview_Dark"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerBlePermissionPreview_Light"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerSavedEmptyPreview_Dark"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerSavedEmptyPreview_Light"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerSavedPopulatedPreview_Dark"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerSavedPopulatedPreview_Light"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerTcpPreview_Dark"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerTcpPreview_Light"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerUsbEmptyPreview_Dark"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerUsbEmptyPreview_Light"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerUsbFewPreview_Dark"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerUsbFewPreview_Light"
     },
     {
       "module": "app",
