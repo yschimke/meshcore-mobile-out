@@ -428,7 +428,7 @@
     "functionName": "DeviceStatusFailedPreview",
     "module": "app",
     "renderBasename": "DeviceStatusFailedPreview_Dark-13c58e9f.png",
-    "sha256": "9d248d6ad40d86e163ec2bbdf4da69e545334cfb527e0cacbd8723b66f0f8e61",
+    "sha256": "19e3ce3d4738c394e1332cd435c58d5dd33121d73aaeef4bf6141bdc67ce7d85",
     "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/DeviceScreenPreviews.kt"
   },
   "app/ee.schimke.meshcore.app.ui.DeviceScreenPreviewsKt.DeviceStatusFailedPreview_Light": {
@@ -436,7 +436,7 @@
     "functionName": "DeviceStatusFailedPreview",
     "module": "app",
     "renderBasename": "DeviceStatusFailedPreview_Light-9c07fce5.png",
-    "sha256": "aa5261e806d6bf119354baad2f4781b035aa374e9dd7ae7dfeaea0980fb0143e",
+    "sha256": "4c96c27fbe5fe12f37c9ed116179fe178d9a44ce20c58ceb7ffdfff10e03d1f9",
     "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/DeviceScreenPreviews.kt"
   },
   "app/ee.schimke.meshcore.app.ui.PlayStoreBrandPreviewsKt.PlayStoreFeature_Play Store \u2014 feature graphic (1024x500)": {
