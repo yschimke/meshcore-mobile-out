@@ -1,6 +1,6 @@
 {
     "formatVersion": "compose-preview-history/v1",
-    "generatedFrom": "46d18a2973e44b009b4174dbdb28e92a8b6fb224",
+    "generatedFrom": "aa490c3530f79578a8aeb8e7157bc1ca0be25c11",
     "previews": {
         "app/activity__MainActivity": {
             "path": "renders/app/activity__MainActivity.png",
@@ -1494,6 +1494,13 @@
             "path": "renders/app/DeviceStatusFailedPreview_Dark-13c58e9f.png",
             "versions": [
                 {
+                    "blob": "fc7c3b32ba1a1281a1383ec1d1a07f028827c81d",
+                    "commit": "aa490c3530f79578a8aeb8e7157bc1ca0be25c11",
+                    "date": "2026-12-03T01:21:17Z",
+                    "sourceSha": "c9123dfc",
+                    "commits": 1
+                },
+                {
                     "blob": "6d8a84df41faeb95c368605e7cf3a4d273df0494",
                     "commit": "a0dd4de2b9e643701446c2cf66001b0bba53139f",
                     "date": "2026-11-15T13:37:37Z",
@@ -1522,13 +1529,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 4,
+            "observations": 5,
             "unstable": false,
             "flapCount": 0
         },
         "app/ee.schimke.meshcore.app.ui.DeviceScreenPreviewsKt.DeviceStatusFailedPreview_Light": {
             "path": "renders/app/DeviceStatusFailedPreview_Light-9c07fce5.png",
             "versions": [
+                {
+                    "blob": "b4e314f1f2091eeefa7ac1ab13bf15106f495b7a",
+                    "commit": "aa490c3530f79578a8aeb8e7157bc1ca0be25c11",
+                    "date": "2026-12-03T01:21:17Z",
+                    "sourceSha": "c9123dfc",
+                    "commits": 1
+                },
                 {
                     "blob": "3cfe72537fe8f4af5ed7de862f9ac671519341ce",
                     "commit": "a0dd4de2b9e643701446c2cf66001b0bba53139f",
@@ -1558,7 +1572,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 4,
+            "observations": 5,
             "unstable": false,
             "flapCount": 0
         },
