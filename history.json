@@ -1,6 +1,6 @@
 {
     "formatVersion": "compose-preview-history/v1",
-    "generatedFrom": "3287beef6d68bf8e0a929616711fbdd23fb4bb07",
+    "generatedFrom": "da7efbf36ca1a210e08228d7279d8b665f1621d4",
     "previews": {
         "app/activity__MainActivity": {
             "path": "renders/app/activity__MainActivity.png",
@@ -3924,6 +3924,36 @@
             "unstable": false,
             "flapCount": 0
         },
+        "meshcore-components/ee.schimke.meshcore.components.ui.DeviceBodyPreviewsKt.DeviceBodyConversationsPreview_Dark": {
+            "path": "renders/meshcore-components/DeviceBodyConversationsPreview_Dark-c2eb610a.png",
+            "versions": [
+                {
+                    "blob": "eec99a17e5664d6f20b416a1413d3e15183036b4",
+                    "commit": "da7efbf36ca1a210e08228d7279d8b665f1621d4",
+                    "date": "2026-12-26T14:23:37Z",
+                    "sourceSha": "800ab78e",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "meshcore-components/ee.schimke.meshcore.components.ui.DeviceBodyPreviewsKt.DeviceBodyConversationsPreview_Light": {
+            "path": "renders/meshcore-components/DeviceBodyConversationsPreview_Light-576d2cbe.png",
+            "versions": [
+                {
+                    "blob": "a1af8fd4072387e7e4e531afce9854fdc199bee0",
+                    "commit": "da7efbf36ca1a210e08228d7279d8b665f1621d4",
+                    "date": "2026-12-26T14:23:37Z",
+                    "sourceSha": "800ab78e",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
         "meshcore-components/ee.schimke.meshcore.components.ui.DeviceBodyPreviewsKt.DeviceBodyDarkPreview_Device — dark": {
             "path": "renders/meshcore-components/DeviceBodyDarkPreview_Device_dark-8a9024dc.png",
             "versions": [
@@ -4050,6 +4080,36 @@
                 }
             ],
             "observations": 5,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "meshcore-components/ee.schimke.meshcore.components.ui.DeviceBodyPreviewsKt.DeviceBodySearchEmptyPreview_No match": {
+            "path": "renders/meshcore-components/DeviceBodySearchEmptyPreview_No_match-bd215ce7.png",
+            "versions": [
+                {
+                    "blob": "4f2c864c786ef711295b89077afb1e2e8fa7bcc7",
+                    "commit": "da7efbf36ca1a210e08228d7279d8b665f1621d4",
+                    "date": "2026-12-26T14:23:37Z",
+                    "sourceSha": "800ab78e",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "meshcore-components/ee.schimke.meshcore.components.ui.DeviceBodyPreviewsKt.DeviceBodySearchPreview_Search": {
+            "path": "renders/meshcore-components/DeviceBodySearchPreview_Search-5704fcc8.png",
+            "versions": [
+                {
+                    "blob": "1bb42bd8a3df923df69bb6be18b849a873d9099c",
+                    "commit": "da7efbf36ca1a210e08228d7279d8b665f1621d4",
+                    "date": "2026-12-26T14:23:37Z",
+                    "sourceSha": "800ab78e",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
             "unstable": false,
             "flapCount": 0
         },
