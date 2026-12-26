@@ -1,6 +1,6 @@
 {
     "formatVersion": "compose-preview-history/v1",
-    "generatedFrom": "aa490c3530f79578a8aeb8e7157bc1ca0be25c11",
+    "generatedFrom": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
     "previews": {
         "app/activity__MainActivity": {
             "path": "renders/app/activity__MainActivity.png",
@@ -893,6 +893,13 @@
             "path": "renders/app/ConversationListDetailOpenPreview_Foldable-19771cef.png",
             "versions": [
                 {
+                    "blob": "c0903b26c984320a1b5f2474fa5ec926ac27c8ec",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
+                {
                     "blob": "5e5a79d6bc9f273209204471acd5e89f125f757f",
                     "commit": "46d18a2973e44b009b4174dbdb28e92a8b6fb224",
                     "date": "2026-11-24T14:17:56Z",
@@ -914,13 +921,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 3,
+            "observations": 4,
             "unstable": false,
             "flapCount": 0
         },
         "app/ee.schimke.meshcore.app.ui.ConversationListDetailPreviewsKt.ConversationListDetailOpenPreview_Tablet": {
             "path": "renders/app/ConversationListDetailOpenPreview_Tablet-b548f788.png",
             "versions": [
+                {
+                    "blob": "b0395b7e03ca274b0559d66fd07c8d3f2d639ce4",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "dbda41cb94a64b3718ba86b00b3f6d01362bc0f0",
                     "commit": "46d18a2973e44b009b4174dbdb28e92a8b6fb224",
@@ -943,13 +957,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 3,
+            "observations": 4,
             "unstable": false,
             "flapCount": 0
         },
         "app/ee.schimke.meshcore.app.ui.ConversationListDetailPreviewsKt.ConversationListDetailOpenPreview_Tablet, dark": {
             "path": "renders/app/ConversationListDetailOpenPreview_Tablet_dark-1e4cc80f.png",
             "versions": [
+                {
+                    "blob": "7344f384d66b0bb9d26e5d25dd518a0527ae0efc",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "d3cbc3083da657072aa4e499530c6051b23b98b1",
                     "commit": "46d18a2973e44b009b4174dbdb28e92a8b6fb224",
@@ -972,7 +993,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 3,
+            "observations": 4,
             "unstable": false,
             "flapCount": 0
         },
@@ -2592,6 +2613,13 @@
             "path": "renders/app/ThemeFoundationMeshcoreDarkPreview_Foundation_MeshCore_dark-2e48bd2e.png",
             "versions": [
                 {
+                    "blob": "ad9be152f838c8b57a06f4f5e7509502c10449fd",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
+                {
                     "blob": "d9f4ccc706b054fc34541614abb911e97abfe05d",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
                     "date": "2026-10-13T06:11:16Z",
@@ -2599,13 +2627,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "app/ee.schimke.meshcore.app.ui.ThemeFoundationPreviewsKt.ThemeFoundationMeshcoreLightPreview_Foundation — MeshCore light": {
             "path": "renders/app/ThemeFoundationMeshcoreLightPreview_Foundation_MeshCore_light-bd0311bf.png",
             "versions": [
+                {
+                    "blob": "9dfa94f43b7f1ee9fec3ee07f336034d3d1fe99a",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "fad97edf240b2aaf107ec34c548f1fcd8f326ae4",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
@@ -2614,7 +2649,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -2833,6 +2868,13 @@
             "path": "renders/meshcore-components/ChannelChatArabicPreview_Channel_chat_Arabic-3c46d22d.png",
             "versions": [
                 {
+                    "blob": "ab4699ce241a6a5a1b6d6dbda85bd8d3938a5f17",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
+                {
                     "blob": "15e8724db75a1ff6afe28d31258254225d1b2fd6",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
                     "date": "2026-10-13T06:11:16Z",
@@ -2840,7 +2882,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -2848,20 +2890,12 @@
             "path": "renders/meshcore-components/ChannelChatDarkPreview_Channel_chat_dark-ac13324b.png",
             "versions": [
                 {
-                    "blob": "c4616a7e508e9a39b59378a02aa388cde7efd295",
-                    "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
-                    "date": "2026-10-13T06:11:16Z",
-                    "sourceSha": "f23d44ba",
+                    "blob": "ebfc6d7fdb7409768b756d825dd59ee3ab580a70",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
                     "commits": 1
-                }
-            ],
-            "observations": 1,
-            "unstable": false,
-            "flapCount": 0
-        },
-        "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.ChannelChatPreview_Dark": {
-            "path": "renders/meshcore-components/ChannelChatPreview_Dark-32af4dfe.png",
-            "versions": [
+                },
                 {
                     "blob": "c4616a7e508e9a39b59378a02aa388cde7efd295",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
@@ -2870,13 +2904,42 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.ChannelChatPreview_Dark": {
+            "path": "renders/meshcore-components/ChannelChatPreview_Dark-32af4dfe.png",
+            "versions": [
+                {
+                    "blob": "ebfc6d7fdb7409768b756d825dd59ee3ab580a70",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
+                {
+                    "blob": "c4616a7e508e9a39b59378a02aa388cde7efd295",
+                    "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
+                    "date": "2026-10-13T06:11:16Z",
+                    "sourceSha": "f23d44ba",
+                    "commits": 1
+                }
+            ],
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.ChannelChatPreview_Light": {
             "path": "renders/meshcore-components/ChannelChatPreview_Light-241075b1.png",
             "versions": [
+                {
+                    "blob": "0f07678b747bbd3ccf139fa6eb2613c33f3e2e8b",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "6e5d33639a400fa9aafd47b1658455a52e98853f",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
@@ -2885,13 +2948,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.CommandsArabicPreview_Commands — Arabic": {
             "path": "renders/meshcore-components/CommandsArabicPreview_Commands_Arabic-d422501d.png",
             "versions": [
+                {
+                    "blob": "cf58fd474560182986b4eec00b70ce8a5b5d60c9",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "73d1ce9db9d3068c54ceb7b9c95d85d23ffb157a",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
@@ -2900,7 +2970,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -2908,20 +2978,12 @@
             "path": "renders/meshcore-components/CommandsDarkPreview_Commands_dark-d93ca6b4.png",
             "versions": [
                 {
-                    "blob": "6327c43ad14296b5343c2931d9e9884aebf0e4af",
-                    "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
-                    "date": "2026-10-13T06:11:16Z",
-                    "sourceSha": "f23d44ba",
+                    "blob": "505f22af62cc4d1b634893ca709e1fd305dc84fe",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
                     "commits": 1
-                }
-            ],
-            "observations": 1,
-            "unstable": false,
-            "flapCount": 0
-        },
-        "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.CommandsPreview_Dark": {
-            "path": "renders/meshcore-components/CommandsPreview_Dark-435b1f7d.png",
-            "versions": [
+                },
                 {
                     "blob": "6327c43ad14296b5343c2931d9e9884aebf0e4af",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
@@ -2930,13 +2992,42 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.CommandsPreview_Dark": {
+            "path": "renders/meshcore-components/CommandsPreview_Dark-435b1f7d.png",
+            "versions": [
+                {
+                    "blob": "505f22af62cc4d1b634893ca709e1fd305dc84fe",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
+                {
+                    "blob": "6327c43ad14296b5343c2931d9e9884aebf0e4af",
+                    "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
+                    "date": "2026-10-13T06:11:16Z",
+                    "sourceSha": "f23d44ba",
+                    "commits": 1
+                }
+            ],
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.CommandsPreview_Light": {
             "path": "renders/meshcore-components/CommandsPreview_Light-7bc1fb02.png",
             "versions": [
+                {
+                    "blob": "b32f91a3424cb8be869874097e85a7b4f8919049",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "1d151a74ce9ac48d6e89325327b6927cfa537580",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
@@ -2945,13 +3036,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.ContactChatArabicPreview_Contact chat — Arabic": {
             "path": "renders/meshcore-components/ContactChatArabicPreview_Contact_chat_Arabic-dda5d268.png",
             "versions": [
+                {
+                    "blob": "8e068d97cf6dec868febf3cd181127a83b6ce9c4",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "50178f396eb1fcdbbd6f6fe029158c8f51e6b006",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
@@ -2960,7 +3058,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -2968,20 +3066,12 @@
             "path": "renders/meshcore-components/ContactChatDarkPreview_Contact_chat_dark-1dbf3d70.png",
             "versions": [
                 {
-                    "blob": "daa95bd7ae5655ce4f6a531634241b5a52c1d4a7",
-                    "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
-                    "date": "2026-10-13T06:11:16Z",
-                    "sourceSha": "f23d44ba",
+                    "blob": "e01dcfad334cf872a2fdc0eeb2ca9cec8e077215",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
                     "commits": 1
-                }
-            ],
-            "observations": 1,
-            "unstable": false,
-            "flapCount": 0
-        },
-        "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.ContactChatPreview_Dark": {
-            "path": "renders/meshcore-components/ContactChatPreview_Dark-a03644a3.png",
-            "versions": [
+                },
                 {
                     "blob": "daa95bd7ae5655ce4f6a531634241b5a52c1d4a7",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
@@ -2990,13 +3080,42 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.ContactChatPreview_Dark": {
+            "path": "renders/meshcore-components/ContactChatPreview_Dark-a03644a3.png",
+            "versions": [
+                {
+                    "blob": "e01dcfad334cf872a2fdc0eeb2ca9cec8e077215",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
+                {
+                    "blob": "daa95bd7ae5655ce4f6a531634241b5a52c1d4a7",
+                    "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
+                    "date": "2026-10-13T06:11:16Z",
+                    "sourceSha": "f23d44ba",
+                    "commits": 1
+                }
+            ],
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.ContactChatPreview_Light": {
             "path": "renders/meshcore-components/ContactChatPreview_Light-2912dfcd.png",
             "versions": [
+                {
+                    "blob": "e7cfdec128a6472b9ddb024bf886f6d07177f43c",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "2f5fb43600c051a7eddcda3899606391f6d59529",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
@@ -3005,7 +3124,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -3337,6 +3456,13 @@
             "path": "renders/meshcore-components/DeviceSettingsArabicPreview_Device_settings_Arabic-6e225d28.png",
             "versions": [
                 {
+                    "blob": "73e7c1ea1af6f4d95dad056a34a0e2e5b90090a5",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
+                {
                     "blob": "8bd0e67c5da5a318844082b9a934c95e9d763b6d",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
                     "date": "2026-10-13T06:11:16Z",
@@ -3344,13 +3470,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "meshcore-components/ee.schimke.meshcore.components.ui.DeviceSettingsBodyPreviewsKt.DeviceSettingsDarkPreview_Device settings — dark": {
             "path": "renders/meshcore-components/DeviceSettingsDarkPreview_Device_settings_dark-45a7a820.png",
             "versions": [
+                {
+                    "blob": "20560e1067c928c0ebfcc0f91b8769d1a2b472c9",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "9c177834092dc4f562c403a94d9891969252fa3c",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
@@ -3359,13 +3492,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "meshcore-components/ee.schimke.meshcore.components.ui.DeviceSettingsBodyPreviewsKt.DeviceSettingsGermanPreview_Device settings — German": {
             "path": "renders/meshcore-components/DeviceSettingsGermanPreview_Device_settings_German-7864dcd0.png",
             "versions": [
+                {
+                    "blob": "5c93fb6753166652afbeb69e35fde3be83afe6c4",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "435fcc7adc6e52f73c9973ade6e926aa2c65996b",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
@@ -3374,13 +3514,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "meshcore-components/ee.schimke.meshcore.components.ui.DeviceSettingsBodyPreviewsKt.DeviceSettingsJapanesePreview_Device settings — Japanese": {
             "path": "renders/meshcore-components/DeviceSettingsJapanesePreview_Device_settings_Japanese-2aebe55d.png",
             "versions": [
+                {
+                    "blob": "a1a289c03b5ba2132415dc96131371cdb778c48e",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "18a10a495dd136b66be6d6695b1e6501d9798a86",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
@@ -3389,13 +3536,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "meshcore-components/ee.schimke.meshcore.components.ui.DeviceSettingsBodyPreviewsKt.DeviceSettingsPreview_Dark": {
             "path": "renders/meshcore-components/DeviceSettingsPreview_Dark-ae0fa63a.png",
             "versions": [
+                {
+                    "blob": "20560e1067c928c0ebfcc0f91b8769d1a2b472c9",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "9c177834092dc4f562c403a94d9891969252fa3c",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
@@ -3404,13 +3558,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "meshcore-components/ee.schimke.meshcore.components.ui.DeviceSettingsBodyPreviewsKt.DeviceSettingsPreview_Light": {
             "path": "renders/meshcore-components/DeviceSettingsPreview_Light-d1d63021.png",
             "versions": [
+                {
+                    "blob": "c9cbf11e8a031b0230bf549ad7be79204c16aff9",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "ef1304b8cb3771600382f9d10870eb6a6f495093",
                     "commit": "64d54e18d7dd963e7774c186ee06cee28c542047",
@@ -3419,13 +3580,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "meshcore-components/ee.schimke.meshcore.components.ui.MeshcoreListDetailPreviewsKt.MeshcoreListDetailEmptyPreview_List-detail — empty": {
             "path": "renders/meshcore-components/MeshcoreListDetailEmptyPreview_List_detail_empty-85e06f23.png",
             "versions": [
+                {
+                    "blob": "3e5fd378d5f2ca176e7f356155e49efa3506346e",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "b3cc17c44d80ff8926422fc839dd1bf043360810",
                     "commit": "46d18a2973e44b009b4174dbdb28e92a8b6fb224",
@@ -3441,13 +3609,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
         "meshcore-components/ee.schimke.meshcore.components.ui.MeshcoreListDetailPreviewsKt.MeshcoreListDetailOpenPreview_List-detail — open": {
             "path": "renders/meshcore-components/MeshcoreListDetailOpenPreview_List_detail_open-cfdc422a.png",
             "versions": [
+                {
+                    "blob": "a803bc37c15e3bef0b46b104e2e8f18fbe0930ff",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "e766ed6900b0580ae208acc02a8ae52743131035",
                     "commit": "46d18a2973e44b009b4174dbdb28e92a8b6fb224",
@@ -3463,13 +3638,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
         "meshcore-components/ee.schimke.meshcore.components.ui.MeshcoreListDetailPreviewsKt.MeshcoreListDetailOpenPreview_List-detail — open, dark": {
             "path": "renders/meshcore-components/MeshcoreListDetailOpenPreview_List_detail_open_dark-29a9c92f.png",
             "versions": [
+                {
+                    "blob": "efb07cedcfd84e9c07197ae24a754abc4151f316",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                },
                 {
                     "blob": "50bccb18e8e09d45ce30a732777534b7b51e6e83",
                     "commit": "46d18a2973e44b009b4174dbdb28e92a8b6fb224",
@@ -3485,7 +3667,67 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "meshcore-components/ee.schimke.meshcore.components.ui.UsbConnectPanelPreviewsKt.BrowserConnectFirstRunPreview_Browser connect — first run": {
+            "path": "renders/meshcore-components/BrowserConnectFirstRunPreview_Browser_connect_first_run-84bc00ad.png",
+            "versions": [
+                {
+                    "blob": "842ef9ce989bb4c6b85843cda44eed0e0621192e",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "meshcore-components/ee.schimke.meshcore.components.ui.UsbConnectPanelPreviewsKt.BrowserConnectUnpluggedPreview_Browser connect — unplugged": {
+            "path": "renders/meshcore-components/BrowserConnectUnpluggedPreview_Browser_connect_unplugged-641581cd.png",
+            "versions": [
+                {
+                    "blob": "be38a7eb5509c1826bd684dc2362d15f1579e3e5",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "meshcore-components/ee.schimke.meshcore.components.ui.UsbConnectPanelPreviewsKt.BrowserConnectUnpluggedPreview_Browser connect — unplugged, narrow dark": {
+            "path": "renders/meshcore-components/BrowserConnectUnpluggedPreview_Browser_connect_unplugged_narrow_dark-f9291183.png",
+            "versions": [
+                {
+                    "blob": "9ed5250c865698eef3689386d5005297db0abefb",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "meshcore-components/ee.schimke.meshcore.components.ui.UsbConnectPanelPreviewsKt.BrowserConnectUnsupportedPreview_Browser connect — unsupported": {
+            "path": "renders/meshcore-components/BrowserConnectUnsupportedPreview_Browser_connect_unsupported-63bd9abb.png",
+            "versions": [
+                {
+                    "blob": "dd5705e4b8e96388089d32fc2dd4d4ef6ca94044",
+                    "commit": "93d3bc2304fb3f98e65b9742d38927c314bcb92d",
+                    "date": "2026-12-26T13:30:29Z",
+                    "sourceSha": "a85e9120",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
             "unstable": false,
             "flapCount": 0
         },
