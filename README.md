@@ -8,18 +8,22 @@ Auto-generated from `main`. Browse inline or compare against PR branches.
 |---------|-------|
 | `MainActivity` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/activity__MainActivity.png" width="150" /> |
 | `getting-started` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/apptour__getting-started_step00_launch.png" width="150" /> |
-| `getting-started` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/apptour__getting-started_step01_ble_transport_tab.png" width="150" /> |
-| `getting-started` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/apptour__getting-started_step02_saved_devices_tab.png" width="150" /> |
+| `getting-started` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/apptour__getting-started_step01_saved_devices_tab.png" width="150" /> |
+| `getting-started` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/apptour__getting-started_step02_bluetooth_tab.png" width="150" /> |
 | `BleDeviceListEmptyPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/BleDeviceListEmptyPreview_Dark-a4c375a6.png" width="150" /> |
 | `BleDeviceListEmptyPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/BleDeviceListEmptyPreview_Light-30fc76d4.png" width="150" /> |
 | `BleDeviceListFewPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/BleDeviceListFewPreview_Dark-9e4e798a.png" width="150" /> |
 | `BleDeviceListFewPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/BleDeviceListFewPreview_Light-26fca203.png" width="150" /> |
 | `BleDeviceListManyPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/BleDeviceListManyPreview_Dark-35e5e3ad.png" width="150" /> |
 | `BleDeviceListManyPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/BleDeviceListManyPreview_Light-e7253387.png" width="150" /> |
+| `BlePermissionPanelBlockedPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/BlePermissionPanelBlockedPreview_Dark-e1e4e8b2.png" width="150" /> |
+| `BlePermissionPanelBlockedPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/BlePermissionPanelBlockedPreview_Light-d3807b11.png" width="150" /> |
 | `BlePermissionPanelDeniedPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/BlePermissionPanelDeniedPreview_Dark-778e04af.png" width="150" /> |
 | `BlePermissionPanelDeniedPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/BlePermissionPanelDeniedPreview_Light-f486a465.png" width="150" /> |
 | `BlePermissionPanelFirstPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/BlePermissionPanelFirstPreview_Dark-cabb52aa.png" width="150" /> |
 | `BlePermissionPanelFirstPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/BlePermissionPanelFirstPreview_Light-b8c575a4.png" width="150" /> |
+| `ChatInputTooLongPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/ChatInputTooLongPreview_Dark-237db1c3.png" width="150" /> |
+| `ChatInputTooLongPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/ChatInputTooLongPreview_Light-5b8339da.png" width="150" /> |
 | `ContactListEmptyPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/ContactListEmptyPreview_Dark-44b02ab4.png" width="150" /> |
 | `ContactListEmptyPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/ContactListEmptyPreview_Light-979d1648.png" width="150" /> |
 | `ContactListFewPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/ContactListFewPreview_Dark-20fc9db6.png" width="150" /> |
@@ -81,6 +85,8 @@ Auto-generated from `main`. Browse inline or compare against PR branches.
 | `ScannerBleManyPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/ScannerBleManyPreview_Light-42460334.png" width="150" /> |
 | `ScannerBlePermissionPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/ScannerBlePermissionPreview_Dark-277358ee.png" width="150" /> |
 | `ScannerBlePermissionPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/ScannerBlePermissionPreview_Light-cc891856.png" width="150" /> |
+| `ScannerBluetoothOffPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/ScannerBluetoothOffPreview_Dark-ecc53773.png" width="150" /> |
+| `ScannerBluetoothOffPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/ScannerBluetoothOffPreview_Light-a5aa2282.png" width="150" /> |
 | `ScannerSavedEmptyPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/ScannerSavedEmptyPreview_Dark-8b9d6f90.png" width="150" /> |
 | `ScannerSavedEmptyPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/ScannerSavedEmptyPreview_Light-3f0e34c6.png" width="150" /> |
 | `ScannerSavedPopulatedPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/app/ScannerSavedPopulatedPreview_Dark-069a8143.png" width="150" /> |
