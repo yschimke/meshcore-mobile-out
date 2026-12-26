@@ -967,6 +967,22 @@
     "sha256": "aa01ef6cbe2afbfcfcc49646e3e2f82e08b4e448e720ca34475930a52b8a69bd",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceBodyPreviews.kt"
   },
+  "meshcore-components/ee.schimke.meshcore.components.ui.DeviceBodyPreviewsKt.DeviceBodyConversationsPreview_Dark": {
+    "captureLabel": "",
+    "functionName": "DeviceBodyConversationsPreview",
+    "module": "meshcore-components",
+    "renderBasename": "DeviceBodyConversationsPreview_Dark-c2eb610a.png",
+    "sha256": "6960b7d5e143dc39e5805bbe81059cca6c37329f1e5becbb038cbd2c93fbf5d6",
+    "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceBodyPreviews.kt"
+  },
+  "meshcore-components/ee.schimke.meshcore.components.ui.DeviceBodyPreviewsKt.DeviceBodyConversationsPreview_Light": {
+    "captureLabel": "",
+    "functionName": "DeviceBodyConversationsPreview",
+    "module": "meshcore-components",
+    "renderBasename": "DeviceBodyConversationsPreview_Light-576d2cbe.png",
+    "sha256": "3a6ee23a6a0fc175980ec53bbd2205dbf3b4b6f0f40a757634227923c2cc7849",
+    "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceBodyPreviews.kt"
+  },
   "meshcore-components/ee.schimke.meshcore.components.ui.DeviceBodyPreviewsKt.DeviceBodyDarkPreview_Device \u2014 dark": {
     "captureLabel": "",
     "functionName": "DeviceBodyDarkPreview",
@@ -989,6 +1005,22 @@
     "module": "meshcore-components",
     "renderBasename": "DeviceBodyPreview_Light-8f78a2e1.png",
     "sha256": "9596fbfecdbf98d89d72281d9b11fc1a40f9597a1f937b84d295693c5aa266ac",
+    "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceBodyPreviews.kt"
+  },
+  "meshcore-components/ee.schimke.meshcore.components.ui.DeviceBodyPreviewsKt.DeviceBodySearchEmptyPreview_No match": {
+    "captureLabel": "",
+    "functionName": "DeviceBodySearchEmptyPreview",
+    "module": "meshcore-components",
+    "renderBasename": "DeviceBodySearchEmptyPreview_No_match-bd215ce7.png",
+    "sha256": "1c5199d17c2901c63d1681209731b516654abca166dc690cb9ae1250fab18d7f",
+    "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceBodyPreviews.kt"
+  },
+  "meshcore-components/ee.schimke.meshcore.components.ui.DeviceBodyPreviewsKt.DeviceBodySearchPreview_Search": {
+    "captureLabel": "",
+    "functionName": "DeviceBodySearchPreview",
+    "module": "meshcore-components",
+    "renderBasename": "DeviceBodySearchPreview_Search-5704fcc8.png",
+    "sha256": "dc94396e6c9a0ffff0b1967d0ccae37dc73a6f0c77710a3389f436883ee67eca",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.DeviceSettingsBodyPreviewsKt.DeviceSettingsArabicPreview_Device settings \u2014 Arabic": {
