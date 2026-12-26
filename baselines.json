@@ -324,7 +324,7 @@
     "functionName": "ConversationListDetailOpenPreview",
     "module": "app",
     "renderBasename": "ConversationListDetailOpenPreview_Foldable-19771cef.png",
-    "sha256": "79edc249de3b553af9ae06a2ed6588fd5fdc9adbbf4afaf4ee33cca053abfb70",
+    "sha256": "914ab0159ba7c6368b33528b9967dcacd61b1599751659ff631a1e7286a4a093",
     "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ConversationListDetailPreviews.kt"
   },
   "app/ee.schimke.meshcore.app.ui.ConversationListDetailPreviewsKt.ConversationListDetailOpenPreview_Tablet": {
@@ -332,7 +332,7 @@
     "functionName": "ConversationListDetailOpenPreview",
     "module": "app",
     "renderBasename": "ConversationListDetailOpenPreview_Tablet-b548f788.png",
-    "sha256": "4fa6bc11f6184aa9f32d9163e8a36f6a24833ba2bbd7d2184b27af82b9669d3e",
+    "sha256": "695f64e537581e7129e84cfc9b64e59c11be7a17a240f9e5a284ba5d2aae752b",
     "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ConversationListDetailPreviews.kt"
   },
   "app/ee.schimke.meshcore.app.ui.ConversationListDetailPreviewsKt.ConversationListDetailOpenPreview_Tablet, dark": {
@@ -340,7 +340,7 @@
     "functionName": "ConversationListDetailOpenPreview",
     "module": "app",
     "renderBasename": "ConversationListDetailOpenPreview_Tablet_dark-1e4cc80f.png",
-    "sha256": "2288d90477218723b309bbbb9cc6b4e7daffc88707b39b02c5432d7fa1694024",
+    "sha256": "d9db7c95ccfd5243266efd8a7dc71e8ba7595056978c39e36e6f40ed766a7f1c",
     "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ConversationListDetailPreviews.kt"
   },
   "app/ee.schimke.meshcore.app.ui.DeviceScreenPreviewsKt.DeviceBodyLoadingPreview_Dark": {
@@ -700,7 +700,7 @@
     "functionName": "ThemeFoundationMeshcoreDarkPreview",
     "module": "app",
     "renderBasename": "ThemeFoundationMeshcoreDarkPreview_Foundation_MeshCore_dark-2e48bd2e.png",
-    "sha256": "d78fa1b4edc00bdc99f8eb33f99cc00ffa0d13239da88faa44903b3fc850fa5e",
+    "sha256": "05297769b83beec3bf2d412af8a5d904520531bd75c1a3b0b2c0870dcc3fd97c",
     "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ThemeFoundationPreviews.kt"
   },
   "app/ee.schimke.meshcore.app.ui.ThemeFoundationPreviewsKt.ThemeFoundationMeshcoreLightPreview_Foundation \u2014 MeshCore light": {
@@ -708,7 +708,7 @@
     "functionName": "ThemeFoundationMeshcoreLightPreview",
     "module": "app",
     "renderBasename": "ThemeFoundationMeshcoreLightPreview_Foundation_MeshCore_light-bd0311bf.png",
-    "sha256": "d3cd9ca5b560dd8ab33737f5539320ca743f35e2785e5d0baf48a34c5acd629f",
+    "sha256": "53a0a830cd781adde996dd2eaf4673a6b282c51a73120ce930dad8f9bf49447c",
     "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ThemeFoundationPreviews.kt"
   },
   "app/ee.schimke.meshcore.app.widget.WidgetPreviewsKt.DeviceInfoWidgetEmptyPreview_DeviceInfo \u2014 no data": {
@@ -780,7 +780,7 @@
     "functionName": "ChannelChatArabicPreview",
     "module": "meshcore-components",
     "renderBasename": "ChannelChatArabicPreview_Channel_chat_Arabic-3c46d22d.png",
-    "sha256": "b2dced060a47cd11c601f88309f3ee076f645f208cac9928c4ab543b49cdffd9",
+    "sha256": "fd0163162bcf7953de0892473546e8bcefe0d560fb62af3b52e5fb5db97c42be",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/ChatBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.ChannelChatDarkPreview_Channel chat \u2014 dark": {
@@ -788,7 +788,7 @@
     "functionName": "ChannelChatDarkPreview",
     "module": "meshcore-components",
     "renderBasename": "ChannelChatDarkPreview_Channel_chat_dark-ac13324b.png",
-    "sha256": "23d9ae8e79e5275b765fb2a3c47806dcdab86c7c4fc03967073b17306c20a243",
+    "sha256": "0d8b5b338dc49af63409d0cc736e9831b60bede1f16d84146de8b25bd7c41dbc",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/ChatBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.ChannelChatPreview_Dark": {
@@ -796,7 +796,7 @@
     "functionName": "ChannelChatPreview",
     "module": "meshcore-components",
     "renderBasename": "ChannelChatPreview_Dark-32af4dfe.png",
-    "sha256": "23d9ae8e79e5275b765fb2a3c47806dcdab86c7c4fc03967073b17306c20a243",
+    "sha256": "0d8b5b338dc49af63409d0cc736e9831b60bede1f16d84146de8b25bd7c41dbc",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/ChatBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.ChannelChatPreview_Light": {
@@ -804,7 +804,7 @@
     "functionName": "ChannelChatPreview",
     "module": "meshcore-components",
     "renderBasename": "ChannelChatPreview_Light-241075b1.png",
-    "sha256": "9397f7b22250623cdcf1e752e7751b22dd23fb05a5a2698c57ced09e43e6111e",
+    "sha256": "0be6692d0e32c92b6c7f2081b3d7b5369cf91cf7ae0923e83a6d1143f63895d7",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/ChatBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.CommandsArabicPreview_Commands \u2014 Arabic": {
@@ -812,7 +812,7 @@
     "functionName": "CommandsArabicPreview",
     "module": "meshcore-components",
     "renderBasename": "CommandsArabicPreview_Commands_Arabic-d422501d.png",
-    "sha256": "81c44857667903b35a3bf9da8a957390832f2976d3dc5d1399691596604b730a",
+    "sha256": "5975adfc9301f7c74fbac727517d81b377c398baa2ea555eeebca067a3731519",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/ChatBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.CommandsDarkPreview_Commands \u2014 dark": {
@@ -820,7 +820,7 @@
     "functionName": "CommandsDarkPreview",
     "module": "meshcore-components",
     "renderBasename": "CommandsDarkPreview_Commands_dark-d93ca6b4.png",
-    "sha256": "f5da83e034dcb3ded4a8e3b787c820b9e594257f8c67ea6f63243e32518f89d8",
+    "sha256": "561334dc273a54ce8bfa23c5d9e6afc5ae1f50ee5498722555be8090d4c853c4",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/ChatBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.CommandsPreview_Dark": {
@@ -828,7 +828,7 @@
     "functionName": "CommandsPreview",
     "module": "meshcore-components",
     "renderBasename": "CommandsPreview_Dark-435b1f7d.png",
-    "sha256": "f5da83e034dcb3ded4a8e3b787c820b9e594257f8c67ea6f63243e32518f89d8",
+    "sha256": "561334dc273a54ce8bfa23c5d9e6afc5ae1f50ee5498722555be8090d4c853c4",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/ChatBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.CommandsPreview_Light": {
@@ -836,7 +836,7 @@
     "functionName": "CommandsPreview",
     "module": "meshcore-components",
     "renderBasename": "CommandsPreview_Light-7bc1fb02.png",
-    "sha256": "2c2a4ef3d3d18962b3629ceea16acfd05f5b053f87f8eff360ea376a26a12e0c",
+    "sha256": "dbf1e8f4d4d42390859acb7dc06c7031750d4638c52007e5e0ea4d739a3d2c2a",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/ChatBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.ContactChatArabicPreview_Contact chat \u2014 Arabic": {
@@ -844,7 +844,7 @@
     "functionName": "ContactChatArabicPreview",
     "module": "meshcore-components",
     "renderBasename": "ContactChatArabicPreview_Contact_chat_Arabic-dda5d268.png",
-    "sha256": "033b17182d6992130e15d42a6666d12860c880deedd29564988f94ba4a4969de",
+    "sha256": "fa866720afa2c126de0e4cd667f5edc90b96ffe91bd2b53c05f78654fdcb7c41",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/ChatBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.ContactChatDarkPreview_Contact chat \u2014 dark": {
@@ -852,7 +852,7 @@
     "functionName": "ContactChatDarkPreview",
     "module": "meshcore-components",
     "renderBasename": "ContactChatDarkPreview_Contact_chat_dark-1dbf3d70.png",
-    "sha256": "cb2fdbe128cd65df32dd753c0e953710d4f7f2a49e4358b2459a10c2ad463ef8",
+    "sha256": "1d1e2a9e414ff3ad041311c0966307596c964d540b99dc6672eb5e559620cf8e",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/ChatBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.ContactChatPreview_Dark": {
@@ -860,7 +860,7 @@
     "functionName": "ContactChatPreview",
     "module": "meshcore-components",
     "renderBasename": "ContactChatPreview_Dark-a03644a3.png",
-    "sha256": "cb2fdbe128cd65df32dd753c0e953710d4f7f2a49e4358b2459a10c2ad463ef8",
+    "sha256": "1d1e2a9e414ff3ad041311c0966307596c964d540b99dc6672eb5e559620cf8e",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/ChatBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.ChatBodyPreviewsKt.ContactChatPreview_Light": {
@@ -868,7 +868,7 @@
     "functionName": "ContactChatPreview",
     "module": "meshcore-components",
     "renderBasename": "ContactChatPreview_Light-2912dfcd.png",
-    "sha256": "5bbf3c7d27e9c849e5935de6d860c2f37bb551e5ac884c74083c106d36f408c3",
+    "sha256": "bc193edeb250fe5823c96bceb6291e2769bfc25259a8951dd5f88b4e6c123875",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/ChatBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.DeviceBodyPreviewsKt.CachedDeviceBodyArabicPreview_Cached device \u2014 Arabic": {
@@ -948,7 +948,7 @@
     "functionName": "DeviceSettingsArabicPreview",
     "module": "meshcore-components",
     "renderBasename": "DeviceSettingsArabicPreview_Device_settings_Arabic-6e225d28.png",
-    "sha256": "0e49589dcb301c354c08bb6b8fb583dc22bd5a94750cdc81defa8aaf65b71507",
+    "sha256": "126993b3e119e2345b6bcacf49f671f69cd32c4b1d18c2a169adc37349ea26de",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceSettingsBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.DeviceSettingsBodyPreviewsKt.DeviceSettingsDarkPreview_Device settings \u2014 dark": {
@@ -956,7 +956,7 @@
     "functionName": "DeviceSettingsDarkPreview",
     "module": "meshcore-components",
     "renderBasename": "DeviceSettingsDarkPreview_Device_settings_dark-45a7a820.png",
-    "sha256": "14f66b5ee126fe701ab0ba105811da6d4795e0605668ca53da2e020ade444bf4",
+    "sha256": "bc835d13cdd243504d47ae4a243447848f68efffaeadd0b2b50877dd4e86f02a",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceSettingsBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.DeviceSettingsBodyPreviewsKt.DeviceSettingsGermanPreview_Device settings \u2014 German": {
@@ -964,7 +964,7 @@
     "functionName": "DeviceSettingsGermanPreview",
     "module": "meshcore-components",
     "renderBasename": "DeviceSettingsGermanPreview_Device_settings_German-7864dcd0.png",
-    "sha256": "3c03de6c3525c8ea28da69ae27251a581f068c656ceb44289a3e3cc1683b382e",
+    "sha256": "0959c25bb2d44b5ad0a2207ae8e5f41a42eec17cb973942be33b0ade4411e18f",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceSettingsBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.DeviceSettingsBodyPreviewsKt.DeviceSettingsJapanesePreview_Device settings \u2014 Japanese": {
@@ -972,7 +972,7 @@
     "functionName": "DeviceSettingsJapanesePreview",
     "module": "meshcore-components",
     "renderBasename": "DeviceSettingsJapanesePreview_Device_settings_Japanese-2aebe55d.png",
-    "sha256": "492b92598a292da43906fa302c470d1af8399e63a1d5be677b7417f3b85b71b1",
+    "sha256": "74885b62ae499e88bb73c02f0c21d8b578ac4c0c48c7bf7c90edc7c3f537a91e",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceSettingsBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.DeviceSettingsBodyPreviewsKt.DeviceSettingsPreview_Dark": {
@@ -980,7 +980,7 @@
     "functionName": "DeviceSettingsPreview",
     "module": "meshcore-components",
     "renderBasename": "DeviceSettingsPreview_Dark-ae0fa63a.png",
-    "sha256": "14f66b5ee126fe701ab0ba105811da6d4795e0605668ca53da2e020ade444bf4",
+    "sha256": "bc835d13cdd243504d47ae4a243447848f68efffaeadd0b2b50877dd4e86f02a",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceSettingsBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.DeviceSettingsBodyPreviewsKt.DeviceSettingsPreview_Light": {
@@ -988,7 +988,7 @@
     "functionName": "DeviceSettingsPreview",
     "module": "meshcore-components",
     "renderBasename": "DeviceSettingsPreview_Light-d1d63021.png",
-    "sha256": "b0e6fbce5e13022918593f19c980b57ec99b81ff1f277a687cd46e57daf55332",
+    "sha256": "09366b618afb838eecd1c49172702ef4450944555c5331ccea24e7ce84d4371d",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceSettingsBodyPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.MeshcoreListDetailPreviewsKt.MeshcoreListDetailEmptyPreview_List-detail \u2014 empty": {
@@ -996,7 +996,7 @@
     "functionName": "MeshcoreListDetailEmptyPreview",
     "module": "meshcore-components",
     "renderBasename": "MeshcoreListDetailEmptyPreview_List_detail_empty-85e06f23.png",
-    "sha256": "16528edb67692e20205f60187d5b71a0201f4ed7e030b5e0d22d52bb8d71430f",
+    "sha256": "de410e277c8ecfb559d3350db7646a3dbd4dc3349274533afb0c4f6b59133d8f",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/MeshcoreListDetailPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.MeshcoreListDetailPreviewsKt.MeshcoreListDetailOpenPreview_List-detail \u2014 open": {
@@ -1004,7 +1004,7 @@
     "functionName": "MeshcoreListDetailOpenPreview",
     "module": "meshcore-components",
     "renderBasename": "MeshcoreListDetailOpenPreview_List_detail_open-cfdc422a.png",
-    "sha256": "90ebfd68ebfc3804803ccc8e71ffd36386ea0a4b736b383d2a878993c74f02d7",
+    "sha256": "93729b39340cbecc20cb5958725a4f648a171f6ce4bb40dcfefc541f6e96bd6d",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/MeshcoreListDetailPreviews.kt"
   },
   "meshcore-components/ee.schimke.meshcore.components.ui.MeshcoreListDetailPreviewsKt.MeshcoreListDetailOpenPreview_List-detail \u2014 open, dark": {
@@ -1012,8 +1012,40 @@
     "functionName": "MeshcoreListDetailOpenPreview",
     "module": "meshcore-components",
     "renderBasename": "MeshcoreListDetailOpenPreview_List_detail_open_dark-29a9c92f.png",
-    "sha256": "123b18cfbde09dadb42272db477c61aaed6972f520866ec458b7de09079d574e",
+    "sha256": "ff483444cd7bc415dd295dd23d5480a3456e91b1b78b34d08807a91e645d0033",
     "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/MeshcoreListDetailPreviews.kt"
+  },
+  "meshcore-components/ee.schimke.meshcore.components.ui.UsbConnectPanelPreviewsKt.BrowserConnectFirstRunPreview_Browser connect \u2014 first run": {
+    "captureLabel": "",
+    "functionName": "BrowserConnectFirstRunPreview",
+    "module": "meshcore-components",
+    "renderBasename": "BrowserConnectFirstRunPreview_Browser_connect_first_run-84bc00ad.png",
+    "sha256": "5a2ff655ea10da379f68830296d23f3536d93bae727743a67588928d527f19bb",
+    "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/UsbConnectPanelPreviews.kt"
+  },
+  "meshcore-components/ee.schimke.meshcore.components.ui.UsbConnectPanelPreviewsKt.BrowserConnectUnpluggedPreview_Browser connect \u2014 unplugged": {
+    "captureLabel": "",
+    "functionName": "BrowserConnectUnpluggedPreview",
+    "module": "meshcore-components",
+    "renderBasename": "BrowserConnectUnpluggedPreview_Browser_connect_unplugged-641581cd.png",
+    "sha256": "55b5d2f7e2d212803ce5d259da7d0abf2f2cbc3996c360690315e0a490367208",
+    "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/UsbConnectPanelPreviews.kt"
+  },
+  "meshcore-components/ee.schimke.meshcore.components.ui.UsbConnectPanelPreviewsKt.BrowserConnectUnpluggedPreview_Browser connect \u2014 unplugged, narrow dark": {
+    "captureLabel": "",
+    "functionName": "BrowserConnectUnpluggedPreview",
+    "module": "meshcore-components",
+    "renderBasename": "BrowserConnectUnpluggedPreview_Browser_connect_unplugged_narrow_dark-f9291183.png",
+    "sha256": "c47a8d597c06b0e75b89d3f62a06e8584577dcbdbf4b8bf94162037ff70c6b7f",
+    "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/UsbConnectPanelPreviews.kt"
+  },
+  "meshcore-components/ee.schimke.meshcore.components.ui.UsbConnectPanelPreviewsKt.BrowserConnectUnsupportedPreview_Browser connect \u2014 unsupported": {
+    "captureLabel": "",
+    "functionName": "BrowserConnectUnsupportedPreview",
+    "module": "meshcore-components",
+    "renderBasename": "BrowserConnectUnsupportedPreview_Browser_connect_unsupported-63bd9abb.png",
+    "sha256": "671f39abeb8a27ce0ab899ca198a1720fc9ef43281d9cde81085e3e52e9902d3",
+    "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/UsbConnectPanelPreviews.kt"
   },
   "wear/activity__LicenseActivity": {
     "captureLabel": "",

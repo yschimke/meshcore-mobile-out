@@ -138,6 +138,10 @@ Auto-generated from `main`. Browse inline or compare against PR branches.
 | `MeshcoreListDetailEmptyPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/meshcore-components/MeshcoreListDetailEmptyPreview_List_detail_empty-85e06f23.png" width="150" /> |
 | `MeshcoreListDetailOpenPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/meshcore-components/MeshcoreListDetailOpenPreview_List_detail_open-cfdc422a.png" width="150" /> |
 | `MeshcoreListDetailOpenPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/meshcore-components/MeshcoreListDetailOpenPreview_List_detail_open_dark-29a9c92f.png" width="150" /> |
+| `BrowserConnectFirstRunPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/meshcore-components/BrowserConnectFirstRunPreview_Browser_connect_first_run-84bc00ad.png" width="150" /> |
+| `BrowserConnectUnpluggedPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/meshcore-components/BrowserConnectUnpluggedPreview_Browser_connect_unplugged-641581cd.png" width="150" /> |
+| `BrowserConnectUnpluggedPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/meshcore-components/BrowserConnectUnpluggedPreview_Browser_connect_unplugged_narrow_dark-f9291183.png" width="150" /> |
+| `BrowserConnectUnsupportedPreview` | <img src="https://raw.githubusercontent.com/yschimke/meshcore-mobile-out/compose-preview/main/renders/meshcore-components/BrowserConnectUnsupportedPreview_Browser_connect_unsupported-63bd9abb.png" width="150" /> |
 
 ## wear
 
