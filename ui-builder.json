@@ -64,7 +64,8 @@
                 }
             ],
             "description": null,
-            "primary": null
+            "primary": null,
+            "device": null
         },
         "colorTokens": null,
         "assetRegistry": null,
@@ -3322,7 +3323,8 @@
                 "exportProjection": null
             }
         },
-        "designTokens": null
+        "designTokens": null,
+        "remoteJson": null
     },
     "diagnostics": []
 }

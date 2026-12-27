@@ -38,23 +38,23 @@ customising the live render are two ends of one workflow.
 
 | | |
 | --- | --- |
-| Components | **88** |
-| Rendered images (PNG) | **149** |
-| Editable wireframes (SVG) | **84** |
-| Editable design vectors (figma-svg) | **84** |
-| Components with a11y greenlines | **53** |
+| Components | **99** |
+| Rendered images (PNG) | **168** |
+| Editable wireframes (SVG) | **95** |
+| Editable design vectors (figma-svg) | **95** |
+| Components with a11y greenlines | **64** |
 | Library | `androidx.compose.material3:material3`<br>`ee.schimke.meshcore:meshcore-components (MeshcoreTheme)` |
-| Renderer | compose-preview 2.86.0 |
+| Renderer | compose-preview 2.113.4 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-11-07 |
+| Generated | 2026-12-27 |
 
 ## Components by group
 
 | Group | Count |
 | --- | ---: |
-| Previews | 31 |
+| Previews | 41 |
+| Scanner | 10 |
 | Devices - Large Round | 10 |
-| Scanner | 9 |
 | Device screen | 8 |
 | Contacts | 7 |
 | Foundation | 4 |

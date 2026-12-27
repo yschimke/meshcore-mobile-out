@@ -635,7 +635,7 @@
       "wireframe": "wireframes/devicesummarycard-populated.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 100,
+      "bodyLine": 101,
       "sourceDirectory": "app",
       "sourceFunction": "DeviceSummaryCardPopulatedPreview"
     },
@@ -707,7 +707,7 @@
       "wireframe": "wireframes/devicesummarycard-loading.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 127,
+      "bodyLine": 128,
       "sourceDirectory": "app",
       "sourceFunction": "DeviceSummaryCardLoadingPreview"
     },
@@ -793,7 +793,7 @@
       "wireframe": "wireframes/devicesummarycard-lowbattery.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 141,
+      "bodyLine": 142,
       "sourceDirectory": "app",
       "sourceFunction": "DeviceSummaryCardLowBatteryPreview"
     },
@@ -861,7 +861,7 @@
       "wireframe": "wireframes/contactrow-chat.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 180,
+      "bodyLine": 181,
       "sourceDirectory": "app",
       "sourceFunction": "ContactRowChatPreview"
     },
@@ -929,7 +929,7 @@
       "wireframe": "wireframes/contactrow-repeater.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 196,
+      "bodyLine": 197,
       "sourceDirectory": "app",
       "sourceFunction": "ContactRowRepeaterPreview"
     },
@@ -997,7 +997,7 @@
       "wireframe": "wireframes/contactrow-room.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 212,
+      "bodyLine": 213,
       "sourceDirectory": "app",
       "sourceFunction": "ContactRowRoomPreview"
     },
@@ -1065,7 +1065,7 @@
       "wireframe": "wireframes/contactrow-sensor.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 228,
+      "bodyLine": 229,
       "sourceDirectory": "app",
       "sourceFunction": "ContactRowSensorPreview"
     },
@@ -1112,7 +1112,7 @@
       "wireframe": "wireframes/contactlist-empty.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 244,
+      "bodyLine": 245,
       "sourceDirectory": "app",
       "sourceFunction": "ContactListEmptyPreview"
     },
@@ -1198,7 +1198,7 @@
       "wireframe": "wireframes/contactlist-few.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 264,
+      "bodyLine": 265,
       "sourceDirectory": "app",
       "sourceFunction": "ContactListFewPreview"
     },
@@ -1318,7 +1318,7 @@
       "wireframe": "wireframes/contactlist-many.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 288,
+      "bodyLine": 289,
       "sourceDirectory": "app",
       "sourceFunction": "ContactListManyPreview"
     },
@@ -1367,7 +1367,7 @@
       "wireframe": "wireframes/bledevicelist-empty.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 310,
+      "bodyLine": 311,
       "sourceDirectory": "app",
       "sourceFunction": "BleDeviceListEmptyPreview"
     },
@@ -1496,7 +1496,7 @@
       "wireframe": "wireframes/bledevicelist-few.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 332,
+      "bodyLine": 333,
       "sourceDirectory": "app",
       "sourceFunction": "BleDeviceListFewPreview"
     },
@@ -1740,7 +1740,7 @@
       "wireframe": "wireframes/bledevicelist-many.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 357,
+      "bodyLine": 358,
       "sourceDirectory": "app",
       "sourceFunction": "BleDeviceListManyPreview"
     },
@@ -1874,7 +1874,7 @@
       "wireframe": "wireframes/tcpconnectpanel-idle.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 387,
+      "bodyLine": 388,
       "sourceDirectory": "app",
       "sourceFunction": "TcpConnectPanelIdlePreview"
     },
@@ -2008,7 +2008,7 @@
       "wireframe": "wireframes/tcpconnectpanel-busy.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 403,
+      "bodyLine": 404,
       "sourceDirectory": "app",
       "sourceFunction": "TcpConnectPanelBusyPreview"
     },
@@ -2098,7 +2098,7 @@
       "wireframe": "wireframes/blepermissionpanel-first.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 421,
+      "bodyLine": 422,
       "sourceDirectory": "app",
       "sourceFunction": "BlePermissionPanelFirstPreview"
     },
@@ -2110,7 +2110,7 @@
           "path": "images/blepermissionpanel-denied/ideal__default__light__compact.png",
           "state": "default",
           "width": 893,
-          "height": 628,
+          "height": 562,
           "theme": "light",
           "size": "compact",
           "livePreview": "https://preview.coo.ee/meshcore-mobile/p/blepermissionpanel-denied__ideal__default__light__compact",
@@ -2126,7 +2126,7 @@
           "path": "images/blepermissionpanel-denied/ideal__default__dark__compact.png",
           "state": "default",
           "width": 893,
-          "height": 628,
+          "height": 562,
           "theme": "dark",
           "size": "compact",
           "livePreview": "https://preview.coo.ee/meshcore-mobile/p/blepermissionpanel-denied__ideal__default__dark__compact",
@@ -2148,14 +2148,14 @@
             "role": "button",
             "bounds": {
               "x": 84,
-              "y": 429,
+              "y": 363,
               "width": 296,
               "height": 105
             }
           },
           "bounds": {
             "x": 84,
-            "y": 429,
+            "y": 363,
             "width": 296,
             "height": 105
           }
@@ -2167,14 +2167,14 @@
             "x": 42,
             "y": 42,
             "width": 808,
-            "height": 544
+            "height": 478
           },
           "cornerRadius": 12
         },
         {
           "bounds": {
             "x": 84,
-            "y": 429,
+            "y": 363,
             "width": 296,
             "height": 105
           },
@@ -2188,7 +2188,7 @@
       "wireframe": "wireframes/blepermissionpanel-denied.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 437,
+      "bodyLine": 438,
       "sourceDirectory": "app",
       "sourceFunction": "BlePermissionPanelDeniedPreview"
     },
@@ -2281,6 +2281,26 @@
           "detail": {
             "role": "button",
             "bounds": {
+              "x": 368,
+              "y": 734,
+              "width": 341,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 368,
+            "y": 734,
+            "width": 341,
+            "height": 105
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
               "x": 950,
               "y": 32,
               "width": 105,
@@ -2304,6 +2324,16 @@
             "height": 8
           },
           "cornerRadius": 3
+        },
+        {
+          "bounds": {
+            "x": 368,
+            "y": 734,
+            "width": 341,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
         },
         {
           "bounds": {
@@ -2336,13 +2366,13 @@
       "wireframe": "wireframes/scanner-savedempty.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
       "sourceModule": ":app",
-      "bodyLine": 384,
+      "bodyLine": 418,
       "sourceDirectory": "app",
       "sourceFunction": "ScannerSavedEmptyPreview",
       "parameters": [
         {
           "name": "savedContent",
-          "type": "() -> Unit",
+          "type": "(() -> Unit) -> Unit",
           "composableSlot": true
         },
         {
@@ -2377,7 +2407,7 @@
         },
         {
           "name": "initialTab",
-          "type": "Int",
+          "type": "Int?",
           "hasDefault": true
         }
       ]
@@ -2694,13 +2724,13 @@
       "wireframe": "wireframes/scanner-savedpopulated.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
       "sourceModule": ":app",
-      "bodyLine": 405,
+      "bodyLine": 439,
       "sourceDirectory": "app",
       "sourceFunction": "ScannerSavedPopulatedPreview",
       "parameters": [
         {
           "name": "savedContent",
-          "type": "() -> Unit",
+          "type": "(() -> Unit) -> Unit",
           "composableSlot": true
         },
         {
@@ -2735,7 +2765,7 @@
         },
         {
           "name": "initialTab",
-          "type": "Int",
+          "type": "Int?",
           "hasDefault": true
         }
       ]
@@ -2866,9 +2896,9 @@
       "redlines": [
         {
           "bounds": {
-            "x": 773,
+            "x": 715,
             "y": 349,
-            "width": 68,
+            "width": 183,
             "height": 8
           },
           "cornerRadius": 3
@@ -2919,17 +2949,17 @@
       ],
       "section": "Screens",
       "group": "Scanner",
-      "caption": "Scanner, BLE tab — permission request panel.",
+      "caption": "Scanner, Bluetooth tab — permission request panel.",
       "wireframe": "wireframes/scanner-blepermission.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
       "sourceModule": ":app",
-      "bodyLine": 428,
+      "bodyLine": 462,
       "sourceDirectory": "app",
       "sourceFunction": "ScannerBlePermissionPreview",
       "parameters": [
         {
           "name": "savedContent",
-          "type": "() -> Unit",
+          "type": "(() -> Unit) -> Unit",
           "composableSlot": true
         },
         {
@@ -2964,7 +2994,236 @@
         },
         {
           "name": "initialTab",
-          "type": "Int",
+          "type": "Int?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "Scanner/BluetoothOff",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/scanner-bluetoothoff/ideal__default__light__compact.png",
+          "state": "default",
+          "width": 1078,
+          "height": 2399,
+          "theme": "light",
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/scanner-bluetoothoff__ideal__default__light__compact",
+          "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerBluetoothOffPreview_Light",
+          "previewParams": {
+            "showBackground": true,
+            "device": "id:pixel_7",
+            "widthDp": 411,
+            "heightDp": 914
+          },
+          "density": 2.625
+        },
+        {
+          "variant": "ideal",
+          "path": "images/scanner-bluetoothoff/ideal__default__dark__compact.png",
+          "state": "default",
+          "width": 1078,
+          "height": 2399,
+          "theme": "dark",
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/scanner-bluetoothoff__ideal__default__dark__compact",
+          "previewId": "ee.schimke.meshcore.app.ui.ScannerScreenKt.ScannerBluetoothOffPreview_Dark",
+          "previewParams": {
+            "uiMode": 32,
+            "showBackground": true,
+            "device": "id:pixel_7",
+            "widthDp": 411,
+            "heightDp": 914
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "tab",
+          "detail": {
+            "role": "tab",
+            "bounds": {
+              "x": 0,
+              "y": 168,
+              "width": 538,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 0,
+            "y": 168,
+            "width": 538,
+            "height": 189
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "tab",
+          "detail": {
+            "role": "tab",
+            "bounds": {
+              "x": 538,
+              "y": 168,
+              "width": 538,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 538,
+            "y": 168,
+            "width": 538,
+            "height": 189
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 84,
+              "y": 614,
+              "width": 263,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 84,
+            "y": 614,
+            "width": 263,
+            "height": 105
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 950,
+              "y": 32,
+              "width": 105,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 950,
+            "y": 32,
+            "width": 105,
+            "height": 105
+          }
+        }
+      ],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 715,
+            "y": 349,
+            "width": 183,
+            "height": 8
+          },
+          "cornerRadius": 3
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 399,
+            "width": 992,
+            "height": 372
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 84,
+            "y": 614,
+            "width": 263,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 43,
+            "y": 48,
+            "width": 333,
+            "height": 72
+          },
+          "padding": {
+            "start": 4,
+            "top": 0,
+            "end": 4,
+            "bottom": 0
+          }
+        },
+        {
+          "bounds": {
+            "x": 950,
+            "y": 32,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        }
+      ],
+      "section": "Screens",
+      "group": "Scanner",
+      "caption": "Scanner, Bluetooth tab — the phone's Bluetooth is off.",
+      "wireframe": "wireframes/scanner-bluetoothoff.svg",
+      "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
+      "sourceModule": ":app",
+      "bodyLine": 483,
+      "sourceDirectory": "app",
+      "sourceFunction": "ScannerBluetoothOffPreview",
+      "parameters": [
+        {
+          "name": "savedContent",
+          "type": "(() -> Unit) -> Unit",
+          "composableSlot": true
+        },
+        {
+          "name": "bleContent",
+          "type": "() -> Unit",
+          "composableSlot": true
+        },
+        {
+          "name": "usbContent",
+          "type": "() -> Unit",
+          "composableSlot": true
+        },
+        {
+          "name": "tcpContent",
+          "type": "() -> Unit",
+          "composableSlot": true
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "onOpenSettings",
+          "type": "() -> Unit",
+          "hasDefault": true
+        },
+        {
+          "name": "developerMode",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "initialTab",
+          "type": "Int?",
           "hasDefault": true
         }
       ]
@@ -3095,9 +3354,9 @@
       "redlines": [
         {
           "bounds": {
-            "x": 773,
+            "x": 715,
             "y": 349,
-            "width": 68,
+            "width": 183,
             "height": 8
           },
           "cornerRadius": 3
@@ -3148,17 +3407,17 @@
       ],
       "section": "Screens",
       "group": "Scanner",
-      "caption": "Scanner, BLE tab — scanning, nothing found yet.",
+      "caption": "Scanner, Bluetooth tab — scanning, nothing found yet.",
       "wireframe": "wireframes/scanner-bleempty.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
       "sourceModule": ":app",
-      "bodyLine": 449,
+      "bodyLine": 504,
       "sourceDirectory": "app",
       "sourceFunction": "ScannerBleEmptyPreview",
       "parameters": [
         {
           "name": "savedContent",
-          "type": "() -> Unit",
+          "type": "(() -> Unit) -> Unit",
           "composableSlot": true
         },
         {
@@ -3193,7 +3452,7 @@
         },
         {
           "name": "initialTab",
-          "type": "Int",
+          "type": "Int?",
           "hasDefault": true
         }
       ]
@@ -3364,9 +3623,9 @@
       "redlines": [
         {
           "bounds": {
-            "x": 773,
+            "x": 715,
             "y": 349,
-            "width": 68,
+            "width": 183,
             "height": 8
           },
           "cornerRadius": 3
@@ -3455,17 +3714,17 @@
       ],
       "section": "Screens",
       "group": "Scanner",
-      "caption": "Scanner, BLE tab — a couple of discovered devices.",
+      "caption": "Scanner, Bluetooth tab — a couple of discovered devices.",
       "wireframe": "wireframes/scanner-blefew.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
       "sourceModule": ":app",
-      "bodyLine": 470,
+      "bodyLine": 525,
       "sourceDirectory": "app",
       "sourceFunction": "ScannerBleFewPreview",
       "parameters": [
         {
           "name": "savedContent",
-          "type": "() -> Unit",
+          "type": "(() -> Unit) -> Unit",
           "composableSlot": true
         },
         {
@@ -3500,7 +3759,7 @@
         },
         {
           "name": "initialTab",
-          "type": "Int",
+          "type": "Int?",
           "hasDefault": true
         }
       ]
@@ -3791,9 +4050,9 @@
       "redlines": [
         {
           "bounds": {
-            "x": 773,
+            "x": 715,
             "y": 349,
-            "width": 68,
+            "width": 183,
             "height": 8
           },
           "cornerRadius": 3
@@ -3996,17 +4255,17 @@
       ],
       "section": "Screens",
       "group": "Scanner",
-      "caption": "Scanner, BLE tab — a long, scrolling result list.",
+      "caption": "Scanner, Bluetooth tab — a long, scrolling result list.",
       "wireframe": "wireframes/scanner-blemany.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
       "sourceModule": ":app",
-      "bodyLine": 491,
+      "bodyLine": 546,
       "sourceDirectory": "app",
       "sourceFunction": "ScannerBleManyPreview",
       "parameters": [
         {
           "name": "savedContent",
-          "type": "() -> Unit",
+          "type": "(() -> Unit) -> Unit",
           "composableSlot": true
         },
         {
@@ -4041,7 +4300,7 @@
         },
         {
           "name": "initialTab",
-          "type": "Int",
+          "type": "Int?",
           "hasDefault": true
         }
       ]
@@ -4260,13 +4519,13 @@
       "wireframe": "wireframes/scanner-usbempty.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
       "sourceModule": ":app",
-      "bodyLine": 514,
+      "bodyLine": 569,
       "sourceDirectory": "app",
       "sourceFunction": "ScannerUsbEmptyPreview",
       "parameters": [
         {
           "name": "savedContent",
-          "type": "() -> Unit",
+          "type": "(() -> Unit) -> Unit",
           "composableSlot": true
         },
         {
@@ -4301,7 +4560,7 @@
         },
         {
           "name": "initialTab",
-          "type": "Int",
+          "type": "Int?",
           "hasDefault": true
         }
       ]
@@ -4568,13 +4827,13 @@
       "wireframe": "wireframes/scanner-usbfew.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
       "sourceModule": ":app",
-      "bodyLine": 536,
+      "bodyLine": 591,
       "sourceDirectory": "app",
       "sourceFunction": "ScannerUsbFewPreview",
       "parameters": [
         {
           "name": "savedContent",
-          "type": "() -> Unit",
+          "type": "(() -> Unit) -> Unit",
           "composableSlot": true
         },
         {
@@ -4609,7 +4868,7 @@
         },
         {
           "name": "initialTab",
-          "type": "Int",
+          "type": "Int?",
           "hasDefault": true
         }
       ]
@@ -4883,13 +5142,13 @@
       "wireframe": "wireframes/scanner-tcp.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ScannerScreen.kt",
       "sourceModule": ":app",
-      "bodyLine": 560,
+      "bodyLine": 615,
       "sourceDirectory": "app",
       "sourceFunction": "ScannerTcpPreview",
       "parameters": [
         {
           "name": "savedContent",
-          "type": "() -> Unit",
+          "type": "(() -> Unit) -> Unit",
           "composableSlot": true
         },
         {
@@ -4924,7 +5183,7 @@
         },
         {
           "name": "initialTab",
-          "type": "Int",
+          "type": "Int?",
           "hasDefault": true
         }
       ]
@@ -4971,26 +5230,6 @@
         }
       ],
       "greenlines": [
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 824,
-              "y": 32,
-              "width": 105,
-              "height": 105
-            }
-          },
-          "bounds": {
-            "x": 824,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          }
-        },
         {
           "kind": "a11y",
           "severity": "info",
@@ -5064,7 +5303,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -5093,12 +5333,22 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
+        },
+        {
+          "bounds": {
+            "x": 491,
+            "y": 831,
+            "width": 95,
+            "height": 95
+          },
+          "cornerRadius": 18.1
         },
         {
           "bounds": {
             "x": 42,
-            "y": 1061,
+            "y": 1082,
             "width": 992,
             "height": 75
           },
@@ -5107,7 +5357,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -5122,16 +5373,6 @@
             "end": 4,
             "bottom": 0
           }
-        },
-        {
-          "bounds": {
-            "x": 824,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          },
-          "role": "Button",
-          "cornerRadius": 20
         },
         {
           "bounds": {
@@ -5196,26 +5437,6 @@
         }
       ],
       "greenlines": [
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 824,
-              "y": 32,
-              "width": 105,
-              "height": 105
-            }
-          },
-          "bounds": {
-            "x": 824,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          }
-        },
         {
           "kind": "a11y",
           "severity": "info",
@@ -5303,7 +5524,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -5332,12 +5554,22 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
+        },
+        {
+          "bounds": {
+            "x": 491,
+            "y": 1052,
+            "width": 95,
+            "height": 95
+          },
+          "cornerRadius": 18.1
         },
         {
           "bounds": {
             "x": 42,
-            "y": 1282,
+            "y": 1303,
             "width": 992,
             "height": 75
           },
@@ -5346,7 +5578,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -5361,16 +5594,6 @@
             "end": 4,
             "bottom": 0
           }
-        },
-        {
-          "bounds": {
-            "x": 824,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          },
-          "role": "Button",
-          "cornerRadius": 20
         },
         {
           "bounds": {
@@ -5435,26 +5658,6 @@
         }
       ],
       "greenlines": [
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 826,
-              "y": 32,
-              "width": 105,
-              "height": 105
-            }
-          },
-          "bounds": {
-            "x": 826,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          }
-        },
         {
           "kind": "a11y",
           "severity": "info",
@@ -5551,7 +5754,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -5601,7 +5805,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -5633,7 +5838,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -5665,7 +5871,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -5697,7 +5904,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -5730,16 +5938,6 @@
             "end": 4,
             "bottom": 0
           }
-        },
-        {
-          "bounds": {
-            "x": 826,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          },
-          "role": "Button",
-          "cornerRadius": 20
         },
         {
           "bounds": {
@@ -5809,7 +6007,7 @@
         },
         {
           "name": "onDisconnect",
-          "type": "() -> Unit"
+          "type": "(() -> Unit)?"
         },
         {
           "name": "modifier",
@@ -5852,6 +6050,26 @@
           "hasDefault": true
         },
         {
+          "name": "contactPreviews",
+          "type": "Map<String, ConversationPreview>",
+          "hasDefault": true
+        },
+        {
+          "name": "channelPreviews",
+          "type": "Map<Int, ConversationPreview>",
+          "hasDefault": true
+        },
+        {
+          "name": "search",
+          "type": "String?",
+          "hasDefault": true
+        },
+        {
+          "name": "onSearchChange",
+          "type": "((String?) -> Unit)?",
+          "hasDefault": true
+        },
+        {
           "name": "onContactClick",
           "type": "(Contact) -> Unit",
           "hasDefault": true
@@ -5868,6 +6086,16 @@
         },
         {
           "name": "onSettingsClick",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        },
+        {
+          "name": "onAppSettingsClick",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        },
+        {
+          "name": "onBack",
           "type": "(() -> Unit)?",
           "hasDefault": true
         },
@@ -5930,26 +6158,6 @@
         }
       ],
       "greenlines": [
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 824,
-              "y": 32,
-              "width": 105,
-              "height": 105
-            }
-          },
-          "bounds": {
-            "x": 824,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          }
-        },
         {
           "kind": "a11y",
           "severity": "info",
@@ -6037,7 +6245,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -6066,7 +6275,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -6098,7 +6308,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -6131,16 +6342,6 @@
             "end": 4,
             "bottom": 0
           }
-        },
-        {
-          "bounds": {
-            "x": 824,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          },
-          "role": "Button",
-          "cornerRadius": 20
         },
         {
           "bounds": {
@@ -6205,26 +6406,6 @@
         }
       ],
       "greenlines": [
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 824,
-              "y": 32,
-              "width": 105,
-              "height": 105
-            }
-          },
-          "bounds": {
-            "x": 824,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          }
-        },
         {
           "kind": "a11y",
           "severity": "info",
@@ -6321,7 +6502,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -6350,7 +6532,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -6418,7 +6601,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -6486,7 +6670,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -6554,7 +6739,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -6623,16 +6809,6 @@
             "end": 4,
             "bottom": 0
           }
-        },
-        {
-          "bounds": {
-            "x": 824,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          },
-          "role": "Button",
-          "cornerRadius": 20
         },
         {
           "bounds": {
@@ -6705,14 +6881,14 @@
             "role": "button",
             "bounds": {
               "x": 84,
-              "y": 425,
+              "y": 440,
               "width": 908,
               "height": 105
             }
           },
           "bounds": {
             "x": 84,
-            "y": 425,
+            "y": 440,
             "width": 908,
             "height": 105
           }
@@ -6724,14 +6900,14 @@
           "detail": {
             "role": "button",
             "bounds": {
-              "x": 950,
+              "x": 22,
               "y": 32,
               "width": 105,
               "height": 105
             }
           },
           "bounds": {
-            "x": 950,
+            "x": 22,
             "y": 32,
             "width": 105,
             "height": 105
@@ -6744,7 +6920,7 @@
             "x": 42,
             "y": 210,
             "width": 992,
-            "height": 372
+            "height": 387
           },
           "cornerRadius": 12
         },
@@ -6753,7 +6929,7 @@
             "x": 84,
             "y": 345,
             "width": 908,
-            "height": 63
+            "height": 78
           },
           "padding": {
             "start": 0,
@@ -6765,7 +6941,7 @@
         {
           "bounds": {
             "x": 84,
-            "y": 425,
+            "y": 440,
             "width": 908,
             "height": 105
           },
@@ -6774,7 +6950,17 @@
         },
         {
           "bounds": {
-            "x": 43,
+            "x": 22,
+            "y": 32,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 148,
             "y": 51,
             "width": 330,
             "height": 66
@@ -6785,16 +6971,6 @@
             "end": 4,
             "bottom": 0
           }
-        },
-        {
-          "bounds": {
-            "x": 950,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          },
-          "role": "Button",
-          "cornerRadius": 20
         }
       ],
       "section": "Screens",
@@ -6858,12 +7034,32 @@
             "bounds": {
               "x": 84,
               "y": 478,
-              "width": 423,
+              "width": 296,
               "height": 105
             }
           },
           "bounds": {
             "x": 84,
+            "y": 478,
+            "width": 296,
+            "height": 105
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 401,
+              "y": 478,
+              "width": 423,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 401,
             "y": 478,
             "width": 423,
             "height": 105
@@ -6876,14 +7072,14 @@
           "detail": {
             "role": "button",
             "bounds": {
-              "x": 950,
+              "x": 22,
               "y": 32,
               "width": 105,
               "height": 105
             }
           },
           "bounds": {
-            "x": 950,
+            "x": 22,
             "y": 32,
             "width": 105,
             "height": 105
@@ -6904,6 +7100,16 @@
           "bounds": {
             "x": 84,
             "y": 478,
+            "width": 296,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 401,
+            "y": 478,
             "width": 423,
             "height": 105
           },
@@ -6915,13 +7121,23 @@
             "x": 42,
             "y": 667,
             "width": 992,
-            "height": 850
+            "height": 127
           },
           "cornerRadius": 12
         },
         {
           "bounds": {
-            "x": 43,
+            "x": 22,
+            "y": 32,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 148,
             "y": 51,
             "width": 504,
             "height": 66
@@ -6932,16 +7148,6 @@
             "end": 4,
             "bottom": 0
           }
-        },
-        {
-          "bounds": {
-            "x": 950,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          },
-          "role": "Button",
-          "cornerRadius": 20
         }
       ],
       "section": "Screens",
@@ -6950,7 +7156,7 @@
       "wireframe": "wireframes/device-statusfailed.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/DeviceScreenPreviews.kt",
       "sourceModule": ":app",
-      "bodyLine": 226,
+      "bodyLine": 227,
       "sourceDirectory": "app",
       "sourceFunction": "DeviceStatusFailedPreview"
     },
@@ -7063,35 +7269,15 @@
           "detail": {
             "role": "button",
             "bounds": {
-              "x": 942,
-              "y": 694,
-              "width": 63,
-              "height": 63
-            }
-          },
-          "bounds": {
-            "x": 942,
-            "y": 694,
-            "width": 63,
-            "height": 63
-          }
-        },
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 826,
-              "y": 32,
+              "x": 910,
+              "y": 672,
               "width": 105,
               "height": 105
             }
           },
           "bounds": {
-            "x": 826,
-            "y": 32,
+            "x": 910,
+            "y": 672,
             "width": 105,
             "height": 105
           }
@@ -7176,24 +7362,39 @@
             "x": 42,
             "y": 661,
             "width": 994,
-            "height": 127
+            "height": 126
           },
           "cornerRadius": 8
         },
         {
           "bounds": {
-            "x": 942,
-            "y": 694,
-            "width": 63,
-            "height": 63
+            "x": 142,
+            "y": 704,
+            "width": 757,
+            "height": 40
+          },
+          "label": "Cached data — connect to refresh",
+          "padding": {
+            "start": 0,
+            "top": 12,
+            "end": 0,
+            "bottom": 12
+          }
+        },
+        {
+          "bounds": {
+            "x": 910,
+            "y": 672,
+            "width": 105,
+            "height": 105
           },
           "role": "Button",
-          "cornerRadius": 12
+          "cornerRadius": 20
         },
         {
           "bounds": {
             "x": 42,
-            "y": 820,
+            "y": 819,
             "width": 994,
             "height": 75
           },
@@ -7202,12 +7403,13 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
             "x": 42,
-            "y": 927,
+            "y": 926,
             "width": 994,
             "height": 151
           },
@@ -7216,7 +7418,7 @@
         {
           "bounds": {
             "x": 74,
-            "y": 955,
+            "y": 954,
             "width": 95,
             "height": 95
           },
@@ -7225,7 +7427,7 @@
         {
           "bounds": {
             "x": 42,
-            "y": 1110,
+            "y": 1109,
             "width": 994,
             "height": 75
           },
@@ -7234,12 +7436,13 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
             "x": 42,
-            "y": 1217,
+            "y": 1216,
             "width": 994,
             "height": 151
           },
@@ -7248,7 +7451,7 @@
         {
           "bounds": {
             "x": 74,
-            "y": 1245,
+            "y": 1244,
             "width": 95,
             "height": 95
           },
@@ -7257,7 +7460,7 @@
         {
           "bounds": {
             "x": 42,
-            "y": 1400,
+            "y": 1399,
             "width": 994,
             "height": 75
           },
@@ -7266,12 +7469,13 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
             "x": 42,
-            "y": 1507,
+            "y": 1506,
             "width": 994,
             "height": 151
           },
@@ -7280,7 +7484,7 @@
         {
           "bounds": {
             "x": 74,
-            "y": 1535,
+            "y": 1534,
             "width": 95,
             "height": 95
           },
@@ -7289,7 +7493,7 @@
         {
           "bounds": {
             "x": 42,
-            "y": 1690,
+            "y": 1689,
             "width": 994,
             "height": 75
           },
@@ -7298,12 +7502,13 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
             "x": 42,
-            "y": 1797,
+            "y": 1796,
             "width": 994,
             "height": 151
           },
@@ -7312,7 +7517,7 @@
         {
           "bounds": {
             "x": 74,
-            "y": 1825,
+            "y": 1824,
             "width": 95,
             "height": 95
           },
@@ -7331,16 +7536,6 @@
             "end": 4,
             "bottom": 0
           }
-        },
-        {
-          "bounds": {
-            "x": 826,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          },
-          "role": "Button",
-          "cornerRadius": 20
         },
         {
           "bounds": {
@@ -7469,14 +7664,14 @@
             "role": "button",
             "bounds": {
               "x": 942,
-              "y": 2250,
+              "y": 2253,
               "width": 105,
               "height": 105
             }
           },
           "bounds": {
             "x": 942,
-            "y": 2250,
+            "y": 2253,
             "width": 105,
             "height": 105
           }
@@ -7508,7 +7703,7 @@
             "x": 32,
             "y": 168,
             "width": 1014,
-            "height": 2037
+            "height": 2042
           },
           "padding": {
             "start": 12,
@@ -7520,7 +7715,7 @@
         {
           "bounds": {
             "x": 366,
-            "y": 619,
+            "y": 624,
             "width": 680,
             "height": 134
           },
@@ -7529,7 +7724,7 @@
         {
           "bounds": {
             "x": 398,
-            "y": 640,
+            "y": 645,
             "width": 616,
             "height": 47
           },
@@ -7544,7 +7739,7 @@
         {
           "bounds": {
             "x": 32,
-            "y": 474,
+            "y": 479,
             "width": 750,
             "height": 134
           },
@@ -7553,7 +7748,7 @@
         {
           "bounds": {
             "x": 64,
-            "y": 495,
+            "y": 500,
             "width": 686,
             "height": 47
           },
@@ -7568,7 +7763,7 @@
         {
           "bounds": {
             "x": 454,
-            "y": 329,
+            "y": 334,
             "width": 592,
             "height": 134
           },
@@ -7577,7 +7772,7 @@
         {
           "bounds": {
             "x": 486,
-            "y": 350,
+            "y": 355,
             "width": 528,
             "height": 47
           },
@@ -7592,7 +7787,7 @@
         {
           "bounds": {
             "x": 32,
-            "y": 184,
+            "y": 189,
             "width": 550,
             "height": 134
           },
@@ -7601,7 +7796,7 @@
         {
           "bounds": {
             "x": 64,
-            "y": 205,
+            "y": 210,
             "width": 486,
             "height": 47
           },
@@ -7616,16 +7811,16 @@
         {
           "bounds": {
             "x": 21,
-            "y": 2226,
+            "y": 2231,
             "width": 889,
-            "height": 152
+            "height": 147
           },
           "cornerRadius": 24
         },
         {
           "bounds": {
             "x": 942,
-            "y": 2250,
+            "y": 2253,
             "width": 105,
             "height": 105
           },
@@ -7796,14 +7991,14 @@
             "role": "button",
             "bounds": {
               "x": 942,
-              "y": 2250,
+              "y": 2253,
               "width": 105,
               "height": 105
             }
           },
           "bounds": {
             "x": 942,
-            "y": 2250,
+            "y": 2253,
             "width": 105,
             "height": 105
           }
@@ -7835,7 +8030,7 @@
             "x": 32,
             "y": 168,
             "width": 1014,
-            "height": 2037
+            "height": 2042
           },
           "padding": {
             "start": 12,
@@ -7847,7 +8042,7 @@
         {
           "bounds": {
             "x": 433,
-            "y": 709,
+            "y": 714,
             "width": 613,
             "height": 134
           },
@@ -7856,7 +8051,7 @@
         {
           "bounds": {
             "x": 465,
-            "y": 730,
+            "y": 735,
             "width": 549,
             "height": 47
           },
@@ -7871,7 +8066,7 @@
         {
           "bounds": {
             "x": 516,
-            "y": 564,
+            "y": 569,
             "width": 530,
             "height": 134
           },
@@ -7880,7 +8075,7 @@
         {
           "bounds": {
             "x": 548,
-            "y": 585,
+            "y": 590,
             "width": 466,
             "height": 47
           },
@@ -7895,7 +8090,7 @@
         {
           "bounds": {
             "x": 32,
-            "y": 374,
+            "y": 379,
             "width": 888,
             "height": 179
           },
@@ -7904,7 +8099,7 @@
         {
           "bounds": {
             "x": 64,
-            "y": 440,
+            "y": 445,
             "width": 532,
             "height": 47
           },
@@ -7919,7 +8114,7 @@
         {
           "bounds": {
             "x": 32,
-            "y": 184,
+            "y": 189,
             "width": 888,
             "height": 179
           },
@@ -7928,7 +8123,7 @@
         {
           "bounds": {
             "x": 64,
-            "y": 250,
+            "y": 255,
             "width": 542,
             "height": 47
           },
@@ -7943,16 +8138,16 @@
         {
           "bounds": {
             "x": 21,
-            "y": 2226,
+            "y": 2231,
             "width": 889,
-            "height": 152
+            "height": 147
           },
           "cornerRadius": 24
         },
         {
           "bounds": {
             "x": 942,
-            "y": 2250,
+            "y": 2253,
             "width": 105,
             "height": 105
           },
@@ -8123,14 +8318,14 @@
             "role": "button",
             "bounds": {
               "x": 942,
-              "y": 2250,
+              "y": 2253,
               "width": 105,
               "height": 105
             }
           },
           "bounds": {
             "x": 942,
-            "y": 2250,
+            "y": 2253,
             "width": 105,
             "height": 105
           }
@@ -8162,7 +8357,7 @@
             "x": 32,
             "y": 168,
             "width": 1014,
-            "height": 2037
+            "height": 2042
           },
           "padding": {
             "start": 12,
@@ -8174,7 +8369,7 @@
         {
           "bounds": {
             "x": 32,
-            "y": 664,
+            "y": 669,
             "width": 888,
             "height": 179
           },
@@ -8183,7 +8378,7 @@
         {
           "bounds": {
             "x": 64,
-            "y": 730,
+            "y": 735,
             "width": 795,
             "height": 47
           },
@@ -8198,7 +8393,7 @@
         {
           "bounds": {
             "x": 636,
-            "y": 519,
+            "y": 524,
             "width": 410,
             "height": 134
           },
@@ -8207,7 +8402,7 @@
         {
           "bounds": {
             "x": 668,
-            "y": 540,
+            "y": 545,
             "width": 152,
             "height": 47
           },
@@ -8222,7 +8417,7 @@
         {
           "bounds": {
             "x": 32,
-            "y": 329,
+            "y": 334,
             "width": 888,
             "height": 179
           },
@@ -8231,7 +8426,7 @@
         {
           "bounds": {
             "x": 64,
-            "y": 395,
+            "y": 400,
             "width": 426,
             "height": 47
           },
@@ -8246,7 +8441,7 @@
         {
           "bounds": {
             "x": 706,
-            "y": 184,
+            "y": 189,
             "width": 340,
             "height": 134
           },
@@ -8255,7 +8450,7 @@
         {
           "bounds": {
             "x": 738,
-            "y": 205,
+            "y": 210,
             "width": 137,
             "height": 47
           },
@@ -8270,16 +8465,16 @@
         {
           "bounds": {
             "x": 21,
-            "y": 2226,
+            "y": 2231,
             "width": 889,
-            "height": 152
+            "height": 147
           },
           "cornerRadius": 24
         },
         {
           "bounds": {
             "x": 942,
-            "y": 2250,
+            "y": 2253,
             "width": 105,
             "height": 105
           },
@@ -8911,7 +9106,7 @@
       "wireframe": "wireframes/saveddevices-populated.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/SavedDevicesPanel.kt",
       "sourceModule": ":app",
-      "bodyLine": 324,
+      "bodyLine": 388,
       "sourceDirectory": "app",
       "sourceFunction": "SavedDevicesPopulatedPreview",
       "parameters": [
@@ -8949,6 +9144,11 @@
           "name": "onViewCached",
           "type": "((SavedDevice) -> Unit)?",
           "hasDefault": true
+        },
+        {
+          "name": "onFindRadio",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
         }
       ]
     },
@@ -8960,7 +9160,7 @@
           "path": "images/saveddevices-empty/ideal__default__light.png",
           "state": "default",
           "width": 1050,
-          "height": 492,
+          "height": 450,
           "theme": "light",
           "livePreview": "https://preview.coo.ee/meshcore-mobile/p/saveddevices-empty__ideal__default__light",
           "previewId": "ee.schimke.meshcore.app.ui.SavedDevicesPanelKt.SavedDevicesEmptyPreview_Light",
@@ -8975,7 +9175,7 @@
           "path": "images/saveddevices-empty/ideal__default__dark.png",
           "state": "default",
           "width": 1050,
-          "height": 492,
+          "height": 450,
           "theme": "dark",
           "livePreview": "https://preview.coo.ee/meshcore-mobile/p/saveddevices-empty__ideal__default__dark",
           "previewId": "ee.schimke.meshcore.app.ui.SavedDevicesPanelKt.SavedDevicesEmptyPreview_Dark",
@@ -8995,7 +9195,7 @@
       "wireframe": "wireframes/saveddevices-empty.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/SavedDevicesPanel.kt",
       "sourceModule": ":app",
-      "bodyLine": 346,
+      "bodyLine": 410,
       "sourceDirectory": "app",
       "sourceFunction": "SavedDevicesEmptyPreview",
       "parameters": [
@@ -9033,6 +9233,963 @@
           "name": "onViewCached",
           "type": "((SavedDevice) -> Unit)?",
           "hasDefault": true
+        },
+        {
+          "name": "onFindRadio",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "app/BlePermissionPanelBlockedPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/app-blepermissionpanelblockedpreview/ideal__default__light__compact.png",
+          "state": "default",
+          "width": 893,
+          "height": 562,
+          "theme": "light",
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/app-blepermissionpanelblockedpreview__ideal__default__light__compact",
+          "previewId": "ee.schimke.meshcore.app.ui.ComponentPreviewsKt.BlePermissionPanelBlockedPreview_Light",
+          "previewParams": {
+            "showBackground": true
+          },
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/meshcore-mobile/render/app-blepermissionpanelblockedpreview__ideal__default__light__compact.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/app-blepermissionpanelblockedpreview/ideal__default__dark__compact.png",
+          "state": "default",
+          "width": 893,
+          "height": 562,
+          "theme": "dark",
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/app-blepermissionpanelblockedpreview__ideal__default__dark__compact",
+          "previewId": "ee.schimke.meshcore.app.ui.ComponentPreviewsKt.BlePermissionPanelBlockedPreview_Dark",
+          "previewParams": {
+            "uiMode": 32,
+            "showBackground": true
+          },
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/meshcore-mobile/render/app-blepermissionpanelblockedpreview__ideal__default__dark__compact.svg"
+        }
+      ],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 84,
+              "y": 363,
+              "width": 380,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 84,
+            "y": 363,
+            "width": 380,
+            "height": 105
+          }
+        }
+      ],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 42,
+            "y": 42,
+            "width": 808,
+            "height": 478
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 84,
+            "y": 363,
+            "width": 380,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        }
+      ],
+      "section": ":app",
+      "group": "Previews",
+      "caption": "Light",
+      "wireframe": "wireframes/app-blepermissionpanelblockedpreview.svg",
+      "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
+      "sourceModule": ":app",
+      "bodyLine": 461,
+      "sourceDirectory": "app",
+      "sourceFunction": "BlePermissionPanelBlockedPreview"
+    },
+    {
+      "componentId": "app/ChatInputTooLongPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/app-chatinputtoolongpreview/ideal__default__light__compact.png",
+          "state": "default",
+          "width": 893,
+          "height": 431,
+          "theme": "light",
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/app-chatinputtoolongpreview__ideal__default__light__compact",
+          "previewId": "ee.schimke.meshcore.app.ui.ComponentPreviewsKt.ChatInputTooLongPreview_Light",
+          "previewParams": {
+            "showBackground": true
+          },
+          "density": 2.625
+        },
+        {
+          "variant": "ideal",
+          "path": "images/app-chatinputtoolongpreview/ideal__default__dark__compact.png",
+          "state": "default",
+          "width": 893,
+          "height": 431,
+          "theme": "dark",
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/app-chatinputtoolongpreview__ideal__default__dark__compact",
+          "previewId": "ee.schimke.meshcore.app.ui.ComponentPreviewsKt.ChatInputTooLongPreview_Dark",
+          "previewParams": {
+            "uiMode": 32,
+            "showBackground": true
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 756,
+              "y": 164,
+              "width": 105,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 756,
+            "y": 164,
+            "width": 105,
+            "height": 105
+          }
+        }
+      ],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 21,
+            "y": 21,
+            "width": 703,
+            "height": 336
+          },
+          "cornerRadius": 24
+        },
+        {
+          "bounds": {
+            "x": 756,
+            "y": 164,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        }
+      ],
+      "section": ":app",
+      "group": "Previews",
+      "caption": "Light",
+      "wireframe": "wireframes/app-chatinputtoolongpreview.svg",
+      "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ComponentPreviews.kt",
+      "sourceModule": ":app",
+      "bodyLine": 479,
+      "sourceDirectory": "app",
+      "sourceFunction": "ChatInputTooLongPreview"
+    },
+    {
+      "componentId": "app/ConversationListDetailOpenPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/app-conversationlistdetailopenpreview/ideal__default__expanded.png",
+          "state": "default",
+          "width": 1920,
+          "height": 1200,
+          "size": "expanded",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/app-conversationlistdetailopenpreview__ideal__default__expanded",
+          "previewId": "ee.schimke.meshcore.app.ui.ConversationListDetailPreviewsKt.ConversationListDetailOpenPreview_Tablet",
+          "previewParams": {
+            "showBackground": true,
+            "device": "spec:width=1280dp,height=800dp,dpi=240",
+            "widthDp": 1280,
+            "heightDp": 800
+          },
+          "density": 1.5
+        },
+        {
+          "variant": "ideal",
+          "path": "images/app-conversationlistdetailopenpreview/ideal__default__dark__expanded.png",
+          "state": "default",
+          "width": 1920,
+          "height": 1200,
+          "theme": "dark",
+          "size": "expanded",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/app-conversationlistdetailopenpreview__ideal__default__dark__expanded",
+          "previewId": "ee.schimke.meshcore.app.ui.ConversationListDetailPreviewsKt.ConversationListDetailOpenPreview_Tablet__dark",
+          "previewParams": {
+            "uiMode": 32,
+            "showBackground": true,
+            "device": "spec:width=1280dp,height=800dp,dpi=240",
+            "widthDp": 1280,
+            "heightDp": 800
+          },
+          "density": 1.5
+        },
+        {
+          "variant": "ideal",
+          "path": "images/app-conversationlistdetailopenpreview/ideal__default__foldable.png",
+          "state": "default",
+          "width": 2207,
+          "height": 1766,
+          "size": "foldable",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/app-conversationlistdetailopenpreview__ideal__default__foldable",
+          "previewId": "ee.schimke.meshcore.app.ui.ConversationListDetailPreviewsKt.ConversationListDetailOpenPreview_Foldable",
+          "previewParams": {
+            "showBackground": true,
+            "device": "spec:width=841dp,height=673dp,dpi=420",
+            "widthDp": 841,
+            "heightDp": 673
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 546,
+              "y": 18,
+              "width": 60,
+              "height": 60
+            }
+          },
+          "bounds": {
+            "x": 546,
+            "y": 18,
+            "width": 60,
+            "height": 60
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 1842,
+              "y": 1116,
+              "width": 60,
+              "height": 60
+            }
+          },
+          "bounds": {
+            "x": 1842,
+            "y": 1116,
+            "width": 60,
+            "height": 60
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 666,
+              "y": 18,
+              "width": 60,
+              "height": 60
+            }
+          },
+          "bounds": {
+            "x": 666,
+            "y": 18,
+            "width": 60,
+            "height": 60
+          }
+        }
+      ],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 0,
+            "y": 96,
+            "width": 618,
+            "height": 1104
+          },
+          "padding": {
+            "start": 16,
+            "top": 8,
+            "end": 16,
+            "bottom": 8
+          },
+          "gap": 12
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 108,
+            "width": 570,
+            "height": 250
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 48,
+            "y": 132,
+            "width": 522,
+            "height": 202
+          },
+          "padding": {
+            "start": 16,
+            "top": 16,
+            "end": 16,
+            "bottom": 16
+          },
+          "gap": 10
+        },
+        {
+          "bounds": {
+            "x": 48,
+            "y": 283,
+            "width": 522,
+            "height": 36
+          },
+          "padding": {
+            "start": 0,
+            "top": 10,
+            "end": 0,
+            "bottom": 10
+          }
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 376,
+            "width": 570,
+            "height": 42
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 4
+          },
+          "gap": 8
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 436,
+            "width": 570,
+            "height": 87
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 453,
+            "width": 54,
+            "height": 54
+          },
+          "cornerRadius": 18
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 541,
+            "width": 570,
+            "height": 87
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 558,
+            "width": 54,
+            "height": 54
+          },
+          "cornerRadius": 18
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 646,
+            "width": 570,
+            "height": 42
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 4
+          },
+          "gap": 8
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 706,
+            "width": 570,
+            "height": 87
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 723,
+            "width": 54,
+            "height": 54
+          },
+          "cornerRadius": 18
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 811,
+            "width": 570,
+            "height": 42
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 4
+          },
+          "gap": 8
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 871,
+            "width": 570,
+            "height": 87
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 888,
+            "width": 54,
+            "height": 54
+          },
+          "cornerRadius": 18
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 976,
+            "width": 570,
+            "height": 42
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 4
+          },
+          "gap": 8
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 1036,
+            "width": 570,
+            "height": 87
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 1053,
+            "width": 54,
+            "height": 54
+          },
+          "cornerRadius": 18
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 29,
+            "width": 183,
+            "height": 37
+          },
+          "padding": {
+            "start": 4,
+            "top": 0,
+            "end": 4,
+            "bottom": 0
+          }
+        },
+        {
+          "bounds": {
+            "x": 546,
+            "y": 18,
+            "width": 60,
+            "height": 60
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 672,
+            "y": 96,
+            "width": 1230,
+            "height": 996
+          },
+          "padding": {
+            "start": 12,
+            "top": 0,
+            "end": 12,
+            "bottom": 0
+          }
+        },
+        {
+          "bounds": {
+            "x": 1671,
+            "y": 217,
+            "width": 231,
+            "height": 77
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 1689,
+            "y": 229,
+            "width": 195,
+            "height": 27
+          },
+          "label": "on my way up now",
+          "padding": {
+            "start": 0,
+            "top": 0,
+            "end": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "bounds": {
+            "x": 672,
+            "y": 108,
+            "width": 1158,
+            "height": 103
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 690,
+            "y": 146,
+            "width": 308,
+            "height": 27
+          },
+          "label": "anyone near the north ridge?",
+          "padding": {
+            "start": 0,
+            "top": 2,
+            "end": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "bounds": {
+            "x": 666,
+            "y": 1104,
+            "width": 1158,
+            "height": 84
+          },
+          "cornerRadius": 24
+        },
+        {
+          "bounds": {
+            "x": 1842,
+            "y": 1116,
+            "width": 60,
+            "height": 60
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 666,
+            "y": 18,
+            "width": 60,
+            "height": 60
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 738,
+            "y": 21,
+            "width": 93,
+            "height": 54
+          },
+          "padding": {
+            "start": 4,
+            "top": 0,
+            "end": 4,
+            "bottom": 0
+          }
+        }
+      ],
+      "section": ":app",
+      "group": "Previews",
+      "caption": "Tablet",
+      "wireframe": "wireframes/app-conversationlistdetailopenpreview.svg",
+      "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ConversationListDetailPreviews.kt",
+      "sourceModule": ":app",
+      "bodyLine": 114,
+      "sourceDirectory": "app",
+      "sourceFunction": "ConversationListDetailOpenPreview",
+      "parameters": [
+        {
+          "name": "backStack",
+          "type": "List<NavKey>"
+        }
+      ]
+    },
+    {
+      "componentId": "app/ConversationListDetailEmptyPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/app-conversationlistdetailemptypreview/ideal__default__expanded.png",
+          "state": "default",
+          "width": 1920,
+          "height": 1200,
+          "size": "expanded",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/app-conversationlistdetailemptypreview__ideal__default__expanded",
+          "previewId": "ee.schimke.meshcore.app.ui.ConversationListDetailPreviewsKt.ConversationListDetailEmptyPreview_Tablet",
+          "previewParams": {
+            "showBackground": true,
+            "device": "spec:width=1280dp,height=800dp,dpi=240",
+            "widthDp": 1280,
+            "heightDp": 800
+          },
+          "density": 1.5
+        },
+        {
+          "variant": "ideal",
+          "path": "images/app-conversationlistdetailemptypreview/ideal__default__foldable.png",
+          "state": "default",
+          "width": 2207,
+          "height": 1766,
+          "size": "foldable",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/app-conversationlistdetailemptypreview__ideal__default__foldable",
+          "previewId": "ee.schimke.meshcore.app.ui.ConversationListDetailPreviewsKt.ConversationListDetailEmptyPreview_Foldable",
+          "previewParams": {
+            "showBackground": true,
+            "device": "spec:width=841dp,height=673dp,dpi=420",
+            "widthDp": 841,
+            "heightDp": 673
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 546,
+              "y": 18,
+              "width": 60,
+              "height": 60
+            }
+          },
+          "bounds": {
+            "x": 546,
+            "y": 18,
+            "width": 60,
+            "height": 60
+          }
+        }
+      ],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 0,
+            "y": 96,
+            "width": 618,
+            "height": 1104
+          },
+          "padding": {
+            "start": 16,
+            "top": 8,
+            "end": 16,
+            "bottom": 8
+          },
+          "gap": 12
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 108,
+            "width": 570,
+            "height": 250
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 48,
+            "y": 132,
+            "width": 522,
+            "height": 202
+          },
+          "padding": {
+            "start": 16,
+            "top": 16,
+            "end": 16,
+            "bottom": 16
+          },
+          "gap": 10
+        },
+        {
+          "bounds": {
+            "x": 48,
+            "y": 283,
+            "width": 522,
+            "height": 36
+          },
+          "padding": {
+            "start": 0,
+            "top": 10,
+            "end": 0,
+            "bottom": 10
+          }
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 376,
+            "width": 570,
+            "height": 42
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 4
+          },
+          "gap": 8
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 436,
+            "width": 570,
+            "height": 87
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 453,
+            "width": 54,
+            "height": 54
+          },
+          "cornerRadius": 18
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 541,
+            "width": 570,
+            "height": 87
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 558,
+            "width": 54,
+            "height": 54
+          },
+          "cornerRadius": 18
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 646,
+            "width": 570,
+            "height": 42
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 4
+          },
+          "gap": 8
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 706,
+            "width": 570,
+            "height": 87
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 723,
+            "width": 54,
+            "height": 54
+          },
+          "cornerRadius": 18
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 811,
+            "width": 570,
+            "height": 42
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 4
+          },
+          "gap": 8
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 871,
+            "width": 570,
+            "height": 87
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 888,
+            "width": 54,
+            "height": 54
+          },
+          "cornerRadius": 18
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 976,
+            "width": 570,
+            "height": 42
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 4
+          },
+          "gap": 8
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 1036,
+            "width": 570,
+            "height": 87
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 1053,
+            "width": 54,
+            "height": 54
+          },
+          "cornerRadius": 18
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 29,
+            "width": 183,
+            "height": 37
+          },
+          "padding": {
+            "start": 4,
+            "top": 0,
+            "end": 4,
+            "bottom": 0
+          }
+        },
+        {
+          "bounds": {
+            "x": 546,
+            "y": 18,
+            "width": 60,
+            "height": 60
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        }
+      ],
+      "section": ":app",
+      "group": "Previews",
+      "caption": "Tablet",
+      "wireframe": "wireframes/app-conversationlistdetailemptypreview.svg",
+      "sourceFile": "src/main/kotlin/ee/schimke/meshcore/app/ui/ConversationListDetailPreviews.kt",
+      "sourceModule": ":app",
+      "bodyLine": 121,
+      "sourceDirectory": "app",
+      "sourceFunction": "ConversationListDetailEmptyPreview",
+      "parameters": [
+        {
+          "name": "backStack",
+          "type": "List<NavKey>"
         }
       ]
     },
@@ -9130,26 +10287,6 @@
           "detail": {
             "role": "button",
             "bounds": {
-              "x": 824,
-              "y": 32,
-              "width": 105,
-              "height": 105
-            }
-          },
-          "bounds": {
-            "x": 824,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          }
-        },
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
               "x": 950,
               "y": 32,
               "width": 105,
@@ -9239,7 +10376,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -9289,7 +10427,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -9339,7 +10478,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -9371,7 +10511,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -9403,7 +10544,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -9436,16 +10578,6 @@
             "end": 4,
             "bottom": 0
           }
-        },
-        {
-          "bounds": {
-            "x": 824,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          },
-          "role": "Button",
-          "cornerRadius": 20
         },
         {
           "bounds": {
@@ -9505,26 +10637,6 @@
           "detail": {
             "role": "button",
             "bounds": {
-              "x": 824,
-              "y": 32,
-              "width": 105,
-              "height": 105
-            }
-          },
-          "bounds": {
-            "x": 824,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          }
-        },
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
               "x": 950,
               "y": 32,
               "width": 105,
@@ -9614,7 +10726,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -9664,7 +10777,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -9714,7 +10828,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -9746,7 +10861,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -9778,7 +10894,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -9811,16 +10928,6 @@
             "end": 4,
             "bottom": 0
           }
-        },
-        {
-          "bounds": {
-            "x": 824,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          },
-          "role": "Button",
-          "cornerRadius": 20
         },
         {
           "bounds": {
@@ -10331,9 +11438,9 @@
       "redlines": [
         {
           "bounds": {
-            "x": 773,
+            "x": 715,
             "y": 349,
-            "width": 68,
+            "width": 183,
             "height": 8
           },
           "cornerRadius": 3
@@ -10497,26 +11604,6 @@
           "detail": {
             "role": "button",
             "bounds": {
-              "x": 1008,
-              "y": 24,
-              "width": 80,
-              "height": 80
-            }
-          },
-          "bounds": {
-            "x": 1008,
-            "y": 24,
-            "width": 80,
-            "height": 80
-          }
-        },
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
               "x": 1104,
               "y": 24,
               "width": 80,
@@ -10606,7 +11693,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -10656,7 +11744,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -10706,7 +11795,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -10738,7 +11828,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -10770,7 +11861,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -10803,16 +11895,6 @@
             "end": 4,
             "bottom": 0
           }
-        },
-        {
-          "bounds": {
-            "x": 1008,
-            "y": 24,
-            "width": 80,
-            "height": 80
-          },
-          "role": "Button",
-          "cornerRadius": 20
         },
         {
           "bounds": {
@@ -10863,26 +11945,6 @@
         }
       ],
       "greenlines": [
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 1408,
-              "y": 24,
-              "width": 80,
-              "height": 80
-            }
-          },
-          "bounds": {
-            "x": 1408,
-            "y": 24,
-            "width": 80,
-            "height": 80
-          }
-        },
         {
           "kind": "a11y",
           "severity": "info",
@@ -10979,7 +12041,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -11029,7 +12092,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -11079,7 +12143,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -11111,7 +12176,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -11143,7 +12209,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -11176,16 +12243,6 @@
             "end": 4,
             "bottom": 0
           }
-        },
-        {
-          "bounds": {
-            "x": 1408,
-            "y": 24,
-            "width": 80,
-            "height": 80
-          },
-          "role": "Button",
-          "cornerRadius": 20
         },
         {
           "bounds": {
@@ -12523,14 +13580,14 @@
             "role": "button",
             "bounds": {
               "x": 942,
-              "y": 2250,
+              "y": 2253,
               "width": 105,
               "height": 105
             }
           },
           "bounds": {
             "x": 942,
-            "y": 2250,
+            "y": 2253,
             "width": 105,
             "height": 105
           }
@@ -12562,7 +13619,7 @@
             "x": 32,
             "y": 168,
             "width": 1014,
-            "height": 2037
+            "height": 2042
           },
           "padding": {
             "start": 12,
@@ -12574,7 +13631,7 @@
         {
           "bounds": {
             "x": 366,
-            "y": 619,
+            "y": 624,
             "width": 680,
             "height": 134
           },
@@ -12583,7 +13640,7 @@
         {
           "bounds": {
             "x": 398,
-            "y": 640,
+            "y": 645,
             "width": 616,
             "height": 47
           },
@@ -12598,7 +13655,7 @@
         {
           "bounds": {
             "x": 32,
-            "y": 474,
+            "y": 479,
             "width": 750,
             "height": 134
           },
@@ -12607,7 +13664,7 @@
         {
           "bounds": {
             "x": 64,
-            "y": 495,
+            "y": 500,
             "width": 686,
             "height": 47
           },
@@ -12622,7 +13679,7 @@
         {
           "bounds": {
             "x": 454,
-            "y": 329,
+            "y": 334,
             "width": 592,
             "height": 134
           },
@@ -12631,7 +13688,7 @@
         {
           "bounds": {
             "x": 486,
-            "y": 350,
+            "y": 355,
             "width": 528,
             "height": 47
           },
@@ -12646,7 +13703,7 @@
         {
           "bounds": {
             "x": 32,
-            "y": 184,
+            "y": 189,
             "width": 550,
             "height": 134
           },
@@ -12655,7 +13712,7 @@
         {
           "bounds": {
             "x": 64,
-            "y": 205,
+            "y": 210,
             "width": 486,
             "height": 47
           },
@@ -12670,16 +13727,16 @@
         {
           "bounds": {
             "x": 21,
-            "y": 2226,
+            "y": 2231,
             "width": 889,
-            "height": 152
+            "height": 147
           },
           "cornerRadius": 24
         },
         {
           "bounds": {
             "x": 942,
-            "y": 2250,
+            "y": 2253,
             "width": 105,
             "height": 105
           },
@@ -12812,14 +13869,14 @@
             "role": "button",
             "bounds": {
               "x": 942,
-              "y": 2250,
+              "y": 2253,
               "width": 105,
               "height": 105
             }
           },
           "bounds": {
             "x": 942,
-            "y": 2250,
+            "y": 2253,
             "width": 105,
             "height": 105
           }
@@ -12851,7 +13908,7 @@
             "x": 32,
             "y": 168,
             "width": 1014,
-            "height": 2037
+            "height": 2042
           },
           "padding": {
             "start": 12,
@@ -12863,7 +13920,7 @@
         {
           "bounds": {
             "x": 433,
-            "y": 709,
+            "y": 714,
             "width": 613,
             "height": 134
           },
@@ -12872,7 +13929,7 @@
         {
           "bounds": {
             "x": 465,
-            "y": 730,
+            "y": 735,
             "width": 549,
             "height": 47
           },
@@ -12887,7 +13944,7 @@
         {
           "bounds": {
             "x": 516,
-            "y": 564,
+            "y": 569,
             "width": 530,
             "height": 134
           },
@@ -12896,7 +13953,7 @@
         {
           "bounds": {
             "x": 548,
-            "y": 585,
+            "y": 590,
             "width": 466,
             "height": 47
           },
@@ -12911,7 +13968,7 @@
         {
           "bounds": {
             "x": 32,
-            "y": 374,
+            "y": 379,
             "width": 888,
             "height": 179
           },
@@ -12920,7 +13977,7 @@
         {
           "bounds": {
             "x": 64,
-            "y": 440,
+            "y": 445,
             "width": 532,
             "height": 47
           },
@@ -12935,7 +13992,7 @@
         {
           "bounds": {
             "x": 32,
-            "y": 184,
+            "y": 189,
             "width": 888,
             "height": 179
           },
@@ -12944,7 +14001,7 @@
         {
           "bounds": {
             "x": 64,
-            "y": 250,
+            "y": 255,
             "width": 542,
             "height": 47
           },
@@ -12959,16 +14016,16 @@
         {
           "bounds": {
             "x": 21,
-            "y": 2226,
+            "y": 2231,
             "width": 889,
-            "height": 152
+            "height": 147
           },
           "cornerRadius": 24
         },
         {
           "bounds": {
             "x": 942,
-            "y": 2250,
+            "y": 2253,
             "width": 105,
             "height": 105
           },
@@ -13101,14 +14158,14 @@
             "role": "button",
             "bounds": {
               "x": 942,
-              "y": 2250,
+              "y": 2253,
               "width": 105,
               "height": 105
             }
           },
           "bounds": {
             "x": 942,
-            "y": 2250,
+            "y": 2253,
             "width": 105,
             "height": 105
           }
@@ -13140,7 +14197,7 @@
             "x": 32,
             "y": 168,
             "width": 1014,
-            "height": 2037
+            "height": 2042
           },
           "padding": {
             "start": 12,
@@ -13152,7 +14209,7 @@
         {
           "bounds": {
             "x": 32,
-            "y": 664,
+            "y": 669,
             "width": 888,
             "height": 179
           },
@@ -13161,7 +14218,7 @@
         {
           "bounds": {
             "x": 64,
-            "y": 730,
+            "y": 735,
             "width": 795,
             "height": 47
           },
@@ -13176,7 +14233,7 @@
         {
           "bounds": {
             "x": 636,
-            "y": 519,
+            "y": 524,
             "width": 410,
             "height": 134
           },
@@ -13185,7 +14242,7 @@
         {
           "bounds": {
             "x": 668,
-            "y": 540,
+            "y": 545,
             "width": 152,
             "height": 47
           },
@@ -13200,7 +14257,7 @@
         {
           "bounds": {
             "x": 32,
-            "y": 329,
+            "y": 334,
             "width": 888,
             "height": 179
           },
@@ -13209,7 +14266,7 @@
         {
           "bounds": {
             "x": 64,
-            "y": 395,
+            "y": 400,
             "width": 426,
             "height": 47
           },
@@ -13224,7 +14281,7 @@
         {
           "bounds": {
             "x": 706,
-            "y": 184,
+            "y": 189,
             "width": 340,
             "height": 134
           },
@@ -13233,7 +14290,7 @@
         {
           "bounds": {
             "x": 738,
-            "y": 205,
+            "y": 210,
             "width": 137,
             "height": 47
           },
@@ -13248,16 +14305,16 @@
         {
           "bounds": {
             "x": 21,
-            "y": 2226,
+            "y": 2231,
             "width": 889,
-            "height": 152
+            "height": 147
           },
           "cornerRadius": 24
         },
         {
           "bounds": {
             "x": 942,
-            "y": 2250,
+            "y": 2253,
             "width": 105,
             "height": 105
           },
@@ -13389,26 +14446,6 @@
           "detail": {
             "role": "button",
             "bounds": {
-              "x": 826,
-              "y": 32,
-              "width": 105,
-              "height": 105
-            }
-          },
-          "bounds": {
-            "x": 826,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          }
-        },
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
               "x": 952,
               "y": 32,
               "width": 105,
@@ -13498,7 +14535,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -13527,7 +14565,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -13559,7 +14598,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -13591,7 +14631,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -13624,16 +14665,6 @@
             "end": 4,
             "bottom": 0
           }
-        },
-        {
-          "bounds": {
-            "x": 826,
-            "y": 32,
-            "width": 105,
-            "height": 105
-          },
-          "role": "Button",
-          "cornerRadius": 20
         },
         {
           "bounds": {
@@ -13703,7 +14734,7 @@
         },
         {
           "name": "onDisconnect",
-          "type": "() -> Unit"
+          "type": "(() -> Unit)?"
         },
         {
           "name": "modifier",
@@ -13746,6 +14777,26 @@
           "hasDefault": true
         },
         {
+          "name": "contactPreviews",
+          "type": "Map<String, ConversationPreview>",
+          "hasDefault": true
+        },
+        {
+          "name": "channelPreviews",
+          "type": "Map<Int, ConversationPreview>",
+          "hasDefault": true
+        },
+        {
+          "name": "search",
+          "type": "String?",
+          "hasDefault": true
+        },
+        {
+          "name": "onSearchChange",
+          "type": "((String?) -> Unit)?",
+          "hasDefault": true
+        },
+        {
           "name": "onContactClick",
           "type": "(Contact) -> Unit",
           "hasDefault": true
@@ -13762,6 +14813,16 @@
         },
         {
           "name": "onSettingsClick",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        },
+        {
+          "name": "onAppSettingsClick",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        },
+        {
+          "name": "onBack",
           "type": "(() -> Unit)?",
           "hasDefault": true
         },
@@ -13813,19 +14874,373 @@
           "detail": {
             "role": "button",
             "bounds": {
-              "x": 942,
-              "y": 694,
-              "width": 63,
-              "height": 63
+              "x": 910,
+              "y": 672,
+              "width": 105,
+              "height": 105
             }
           },
           "bounds": {
-            "x": 942,
-            "y": 694,
-            "width": 63,
-            "height": 63
+            "x": 910,
+            "y": 672,
+            "width": 105,
+            "height": 105
           }
         },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 952,
+              "y": 32,
+              "width": 105,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 952,
+            "y": 32,
+            "width": 105,
+            "height": 105
+          }
+        }
+      ],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 0,
+            "y": 168,
+            "width": 1078,
+            "height": 2231
+          },
+          "padding": {
+            "start": 16,
+            "top": 8,
+            "end": 16,
+            "bottom": 8
+          },
+          "gap": 12
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 189,
+            "width": 994,
+            "height": 440
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 84,
+            "y": 231,
+            "width": 910,
+            "height": 356
+          },
+          "padding": {
+            "start": 16,
+            "top": 16,
+            "end": 16,
+            "bottom": 16
+          },
+          "gap": 10
+        },
+        {
+          "bounds": {
+            "x": 84,
+            "y": 497,
+            "width": 910,
+            "height": 63
+          },
+          "padding": {
+            "start": 0,
+            "top": 10,
+            "end": 0,
+            "bottom": 10
+          }
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 661,
+            "width": 994,
+            "height": 126
+          },
+          "cornerRadius": 8
+        },
+        {
+          "bounds": {
+            "x": 142,
+            "y": 704,
+            "width": 757,
+            "height": 40
+          },
+          "label": "Cached data — connect to refresh",
+          "padding": {
+            "start": 0,
+            "top": 12,
+            "end": 0,
+            "bottom": 12
+          }
+        },
+        {
+          "bounds": {
+            "x": 910,
+            "y": 672,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 819,
+            "width": 994,
+            "height": 75
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 4
+          },
+          "gap": 8
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 926,
+            "width": 994,
+            "height": 151
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 74,
+            "y": 954,
+            "width": 95,
+            "height": 95
+          },
+          "cornerRadius": 18.1
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 1109,
+            "width": 994,
+            "height": 75
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 4
+          },
+          "gap": 8
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 1216,
+            "width": 994,
+            "height": 151
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 74,
+            "y": 1244,
+            "width": 95,
+            "height": 95
+          },
+          "cornerRadius": 18.1
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 1399,
+            "width": 994,
+            "height": 75
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 4
+          },
+          "gap": 8
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 1506,
+            "width": 994,
+            "height": 151
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 74,
+            "y": 1534,
+            "width": 95,
+            "height": 95
+          },
+          "cornerRadius": 18.1
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 1689,
+            "width": 994,
+            "height": 75
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 4
+          },
+          "gap": 8
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 1796,
+            "width": 994,
+            "height": 151
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 74,
+            "y": 1824,
+            "width": 95,
+            "height": 95
+          },
+          "cornerRadius": 18.1
+        },
+        {
+          "bounds": {
+            "x": 43,
+            "y": 51,
+            "width": 316,
+            "height": 66
+          },
+          "padding": {
+            "start": 4,
+            "top": 0,
+            "end": 4,
+            "bottom": 0
+          }
+        },
+        {
+          "bounds": {
+            "x": 952,
+            "y": 32,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 0,
+            "width": 994,
+            "height": 63
+          },
+          "padding": {
+            "start": 16,
+            "top": 0,
+            "end": 16,
+            "bottom": 0
+          }
+        },
+        {
+          "bounds": {
+            "x": 397,
+            "y": 2368,
+            "width": 284,
+            "height": 11
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 0
+          },
+          "cornerRadius": 2
+        }
+      ],
+      "section": ":meshcore-components",
+      "group": "Previews",
+      "caption": "Cached device — dark",
+      "wireframe": "wireframes/meshcore-components-cacheddevicebodydarkpreview.svg",
+      "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceBodyPreviews.kt",
+      "sourceModule": ":meshcore-components",
+      "bodyLine": 197,
+      "sourceDirectory": "meshcore-components",
+      "sourceFunction": "CachedDeviceBodyDarkPreview",
+      "parameters": [
+        {
+          "name": "dark",
+          "type": "Boolean",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "meshcore-components/DeviceBodyConversationsPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/meshcore-components-devicebodyconversationspreview/ideal__default__light__compact.png",
+          "state": "default",
+          "width": 1078,
+          "height": 2399,
+          "theme": "light",
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/meshcore-components-devicebodyconversationspreview__ideal__default__light__compact",
+          "previewId": "module_3a6d657368636f72652d636f6d706f6e656e7473__module_6d657368636f72652d636f6d706f6e656e7473__ee.schimke.meshcore.components.ui.DeviceBodyPreviewsKt.DeviceBodyConversationsPreview_Light",
+          "previewParams": {
+            "showBackground": true,
+            "device": "id:pixel_7",
+            "widthDp": 411,
+            "heightDp": 914
+          },
+          "density": 2.625
+        },
+        {
+          "variant": "ideal",
+          "path": "images/meshcore-components-devicebodyconversationspreview/ideal__default__dark__compact.png",
+          "state": "default",
+          "width": 1078,
+          "height": 2399,
+          "theme": "dark",
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/meshcore-components-devicebodyconversationspreview__ideal__default__dark__compact",
+          "previewId": "module_3a6d657368636f72652d636f6d706f6e656e7473__module_6d657368636f72652d636f6d706f6e656e7473__ee.schimke.meshcore.components.ui.DeviceBodyPreviewsKt.DeviceBodyConversationsPreview_Dark",
+          "previewParams": {
+            "uiMode": 32,
+            "showBackground": true,
+            "device": "id:pixel_7",
+            "widthDp": 411,
+            "heightDp": 914
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [
         {
           "kind": "a11y",
           "severity": "info",
@@ -13926,38 +15341,54 @@
             "x": 42,
             "y": 661,
             "width": 994,
-            "height": 127
+            "height": 75
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 4
+          },
+          "gap": 8
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 768,
+            "width": 994,
+            "height": 153
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 74,
+            "y": 797,
+            "width": 95,
+            "height": 95
+          },
+          "cornerRadius": 18.1
+        },
+        {
+          "bounds": {
+            "x": 924,
+            "y": 853,
+            "width": 80,
+            "height": 42
+          },
+          "label": "120 unread messages",
+          "padding": {
+            "start": 4,
+            "top": 0,
+            "end": 4,
+            "bottom": 0
           },
           "cornerRadius": 8
         },
         {
           "bounds": {
-            "x": 942,
-            "y": 694,
-            "width": 63,
-            "height": 63
-          },
-          "role": "Button",
-          "cornerRadius": 12
-        },
-        {
-          "bounds": {
             "x": 42,
-            "y": 820,
-            "width": 994,
-            "height": 75
-          },
-          "padding": {
-            "start": 0,
-            "top": 4,
-            "end": 0,
-            "bottom": 4
-          }
-        },
-        {
-          "bounds": {
-            "x": 42,
-            "y": 927,
+            "y": 953,
             "width": 994,
             "height": 151
           },
@@ -13966,7 +15397,7 @@
         {
           "bounds": {
             "x": 74,
-            "y": 955,
+            "y": 981,
             "width": 95,
             "height": 95
           },
@@ -13975,7 +15406,7 @@
         {
           "bounds": {
             "x": 42,
-            "y": 1110,
+            "y": 1136,
             "width": 994,
             "height": 75
           },
@@ -13984,12 +15415,47 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
             "x": 42,
-            "y": 1217,
+            "y": 1243,
+            "width": 994,
+            "height": 153
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 74,
+            "y": 1272,
+            "width": 95,
+            "height": 95
+          },
+          "cornerRadius": 18.1
+        },
+        {
+          "bounds": {
+            "x": 962,
+            "y": 1328,
+            "width": 42,
+            "height": 42
+          },
+          "label": "2 unread messages",
+          "padding": {
+            "start": 4,
+            "top": 0,
+            "end": 4,
+            "bottom": 0
+          },
+          "cornerRadius": 8
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 1428,
             "width": 994,
             "height": 151
           },
@@ -13998,7 +15464,7 @@
         {
           "bounds": {
             "x": 74,
-            "y": 1245,
+            "y": 1456,
             "width": 95,
             "height": 95
           },
@@ -14007,21 +15473,7 @@
         {
           "bounds": {
             "x": 42,
-            "y": 1400,
-            "width": 994,
-            "height": 75
-          },
-          "padding": {
-            "start": 0,
-            "top": 4,
-            "end": 0,
-            "bottom": 4
-          }
-        },
-        {
-          "bounds": {
-            "x": 42,
-            "y": 1507,
+            "y": 1611,
             "width": 994,
             "height": 151
           },
@@ -14030,7 +15482,7 @@
         {
           "bounds": {
             "x": 74,
-            "y": 1535,
+            "y": 1639,
             "width": 95,
             "height": 95
           },
@@ -14039,7 +15491,7 @@
         {
           "bounds": {
             "x": 42,
-            "y": 1690,
+            "y": 1794,
             "width": 994,
             "height": 75
           },
@@ -14048,12 +15500,13 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
             "x": 42,
-            "y": 1797,
+            "y": 1901,
             "width": 994,
             "height": 151
           },
@@ -14062,7 +15515,7 @@
         {
           "bounds": {
             "x": 74,
-            "y": 1825,
+            "y": 1929,
             "width": 95,
             "height": 95
           },
@@ -14134,17 +15587,378 @@
       ],
       "section": ":meshcore-components",
       "group": "Previews",
-      "caption": "Cached device — dark",
-      "wireframe": "wireframes/meshcore-components-cacheddevicebodydarkpreview.svg",
+      "caption": "Light",
+      "wireframe": "wireframes/meshcore-components-devicebodyconversationspreview.svg",
       "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceBodyPreviews.kt",
       "sourceModule": ":meshcore-components",
-      "bodyLine": 197,
+      "bodyLine": 300,
       "sourceDirectory": "meshcore-components",
-      "sourceFunction": "CachedDeviceBodyDarkPreview",
+      "sourceFunction": "DeviceBodyConversationsPreview",
       "parameters": [
         {
-          "name": "dark",
-          "type": "Boolean",
+          "name": "search",
+          "type": "String?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "meshcore-components/DeviceBodySearchPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/meshcore-components-devicebodysearchpreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 1078,
+          "height": 2399,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/meshcore-components-devicebodysearchpreview__ideal__default__compact",
+          "previewId": "module_3a6d657368636f72652d636f6d706f6e656e7473__module_6d657368636f72652d636f6d706f6e656e7473__ee.schimke.meshcore.components.ui.DeviceBodyPreviewsKt.DeviceBodySearchPreview_Search",
+          "previewParams": {
+            "showBackground": true,
+            "device": "id:pixel_7",
+            "widthDp": 411,
+            "heightDp": 914
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 22,
+              "y": 32,
+              "width": 105,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 22,
+            "y": 32,
+            "width": 105,
+            "height": 105
+          }
+        }
+      ],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 0,
+            "y": 168,
+            "width": 1078,
+            "height": 2231
+          },
+          "padding": {
+            "start": 16,
+            "top": 8,
+            "end": 16,
+            "bottom": 8
+          },
+          "gap": 12
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 290,
+            "width": 994,
+            "height": 153
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 74,
+            "y": 319,
+            "width": 95,
+            "height": 95
+          },
+          "cornerRadius": 18.1
+        },
+        {
+          "bounds": {
+            "x": 924,
+            "y": 375,
+            "width": 80,
+            "height": 42
+          },
+          "label": "120 unread messages",
+          "padding": {
+            "start": 4,
+            "top": 0,
+            "end": 4,
+            "bottom": 0
+          },
+          "cornerRadius": 8
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 576,
+            "width": 994,
+            "height": 153
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 74,
+            "y": 605,
+            "width": 95,
+            "height": 95
+          },
+          "cornerRadius": 18.1
+        },
+        {
+          "bounds": {
+            "x": 962,
+            "y": 661,
+            "width": 42,
+            "height": 42
+          },
+          "label": "2 unread messages",
+          "padding": {
+            "start": 4,
+            "top": 0,
+            "end": 4,
+            "bottom": 0
+          },
+          "cornerRadius": 8
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 761,
+            "width": 994,
+            "height": 151
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 74,
+            "y": 789,
+            "width": 95,
+            "height": 95
+          },
+          "cornerRadius": 18.1
+        },
+        {
+          "bounds": {
+            "x": 22,
+            "y": 32,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 148,
+            "y": 10,
+            "width": 908,
+            "height": 147
+          },
+          "padding": {
+            "start": 4,
+            "top": 0,
+            "end": 4,
+            "bottom": 0
+          }
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 0,
+            "width": 994,
+            "height": 63
+          },
+          "padding": {
+            "start": 16,
+            "top": 0,
+            "end": 16,
+            "bottom": 0
+          }
+        },
+        {
+          "bounds": {
+            "x": 397,
+            "y": 2368,
+            "width": 284,
+            "height": 11
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 0
+          },
+          "cornerRadius": 2
+        }
+      ],
+      "section": ":meshcore-components",
+      "group": "Previews",
+      "caption": "Search",
+      "wireframe": "wireframes/meshcore-components-devicebodysearchpreview.svg",
+      "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceBodyPreviews.kt",
+      "sourceModule": ":meshcore-components",
+      "bodyLine": 304,
+      "sourceDirectory": "meshcore-components",
+      "sourceFunction": "DeviceBodySearchPreview",
+      "parameters": [
+        {
+          "name": "search",
+          "type": "String?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "meshcore-components/DeviceBodySearchEmptyPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/meshcore-components-devicebodysearchemptypreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 1078,
+          "height": 2399,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/meshcore-components-devicebodysearchemptypreview__ideal__default__compact",
+          "previewId": "module_3a6d657368636f72652d636f6d706f6e656e7473__module_6d657368636f72652d636f6d706f6e656e7473__ee.schimke.meshcore.components.ui.DeviceBodyPreviewsKt.DeviceBodySearchEmptyPreview_No_match",
+          "previewParams": {
+            "showBackground": true,
+            "device": "id:pixel_7",
+            "widthDp": 411,
+            "heightDp": 914
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 22,
+              "y": 32,
+              "width": 105,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 22,
+            "y": 32,
+            "width": 105,
+            "height": 105
+          }
+        }
+      ],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 0,
+            "y": 168,
+            "width": 1078,
+            "height": 2231
+          },
+          "padding": {
+            "start": 16,
+            "top": 8,
+            "end": 16,
+            "bottom": 8
+          },
+          "gap": 12
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 231,
+            "width": 399,
+            "height": 47
+          },
+          "label": "No matches for “zulu”",
+          "padding": {
+            "start": 0,
+            "top": 16,
+            "end": 0,
+            "bottom": 16
+          }
+        },
+        {
+          "bounds": {
+            "x": 22,
+            "y": 32,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 148,
+            "y": 10,
+            "width": 908,
+            "height": 147
+          },
+          "padding": {
+            "start": 4,
+            "top": 0,
+            "end": 4,
+            "bottom": 0
+          }
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 0,
+            "width": 994,
+            "height": 63
+          },
+          "padding": {
+            "start": 16,
+            "top": 0,
+            "end": 16,
+            "bottom": 0
+          }
+        },
+        {
+          "bounds": {
+            "x": 397,
+            "y": 2368,
+            "width": 284,
+            "height": 11
+          },
+          "padding": {
+            "start": 0,
+            "top": 4,
+            "end": 0,
+            "bottom": 0
+          },
+          "cornerRadius": 2
+        }
+      ],
+      "section": ":meshcore-components",
+      "group": "Previews",
+      "caption": "No match",
+      "wireframe": "wireframes/meshcore-components-devicebodysearchemptypreview.svg",
+      "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/DeviceBodyPreviews.kt",
+      "sourceModule": ":meshcore-components",
+      "bodyLine": 308,
+      "sourceDirectory": "meshcore-components",
+      "sourceFunction": "DeviceBodySearchEmptyPreview",
+      "parameters": [
+        {
+          "name": "search",
+          "type": "String?",
           "hasDefault": true
         }
       ]
@@ -14368,14 +16182,14 @@
             "role": "button",
             "bounds": {
               "x": 3014,
-              "y": 1951,
+              "y": 1954,
               "width": 105,
               "height": 105
             }
           },
           "bounds": {
             "x": 3014,
-            "y": 1951,
+            "y": 1954,
             "width": 105,
             "height": 105
           }
@@ -14467,7 +16281,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -14517,7 +16332,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -14549,7 +16365,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -14581,7 +16398,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -14630,7 +16448,7 @@
             "x": 1040,
             "y": 168,
             "width": 2078,
-            "height": 1738
+            "height": 1743
           },
           "padding": {
             "start": 12,
@@ -14642,7 +16460,7 @@
         {
           "bounds": {
             "x": 2707,
-            "y": 374,
+            "y": 379,
             "width": 411,
             "height": 134
           },
@@ -14651,7 +16469,7 @@
         {
           "bounds": {
             "x": 2739,
-            "y": 395,
+            "y": 400,
             "width": 341,
             "height": 47
           },
@@ -14666,7 +16484,7 @@
         {
           "bounds": {
             "x": 1040,
-            "y": 184,
+            "y": 189,
             "width": 1952,
             "height": 179
           },
@@ -14675,7 +16493,7 @@
         {
           "bounds": {
             "x": 1072,
-            "y": 250,
+            "y": 255,
             "width": 542,
             "height": 47
           },
@@ -14690,16 +16508,16 @@
         {
           "bounds": {
             "x": 1029,
-            "y": 1927,
+            "y": 1932,
             "width": 1953,
-            "height": 152
+            "height": 147
           },
           "cornerRadius": 24
         },
         {
           "bounds": {
             "x": 3014,
-            "y": 1951,
+            "y": 1954,
             "width": 105,
             "height": 105
           },
@@ -14853,7 +16671,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -14903,7 +16722,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -14935,7 +16755,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -14967,7 +16788,8 @@
             "top": 4,
             "end": 0,
             "bottom": 4
-          }
+          },
+          "gap": 8
         },
         {
           "bounds": {
@@ -15025,6 +16847,484 @@
         {
           "name": "open",
           "type": "ChatDestination?"
+        }
+      ]
+    },
+    {
+      "componentId": "meshcore-components/BrowserConnectFirstRunPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/meshcore-components-browserconnectfirstrunpreview/ideal__default__expanded.png",
+          "state": "default",
+          "width": 3150,
+          "height": 2100,
+          "size": "expanded",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/meshcore-components-browserconnectfirstrunpreview__ideal__default__expanded",
+          "previewId": "module_3a6d657368636f72652d636f6d706f6e656e7473__module_6d657368636f72652d636f6d706f6e656e7473__ee.schimke.meshcore.components.ui.UsbConnectPanelPreviewsKt.BrowserConnectFirstRunPreview_Browser_connect___first_run",
+          "previewParams": {
+            "showBackground": true
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 63,
+              "y": 524,
+              "width": 475,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 63,
+            "y": 524,
+            "width": 475,
+            "height": 105
+          }
+        }
+      ],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 0,
+            "y": 168,
+            "width": 3150,
+            "height": 1932
+          },
+          "padding": {
+            "start": 24,
+            "top": 24,
+            "end": 24,
+            "bottom": 24
+          },
+          "gap": 16
+        },
+        {
+          "bounds": {
+            "x": 63,
+            "y": 524,
+            "width": 475,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 43,
+            "y": 47,
+            "width": 303,
+            "height": 73
+          },
+          "padding": {
+            "start": 4,
+            "top": 0,
+            "end": 4,
+            "bottom": 0
+          }
+        }
+      ],
+      "section": ":meshcore-components",
+      "group": "Previews",
+      "caption": "Browser connect — first run",
+      "wireframe": "wireframes/meshcore-components-browserconnectfirstrunpreview.svg",
+      "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/UsbConnectPanelPreviews.kt",
+      "sourceModule": ":meshcore-components",
+      "bodyLine": 40,
+      "sourceDirectory": "meshcore-components",
+      "sourceFunction": "BrowserConnectFirstRunPreview",
+      "parameters": [
+        {
+          "name": "supported",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "error",
+          "type": "String?",
+          "hasDefault": true
+        },
+        {
+          "name": "radios",
+          "type": "List<UsbRadio>",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "meshcore-components/BrowserConnectUnpluggedPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/meshcore-components-browserconnectunpluggedpreview/ideal__default__expanded.png",
+          "state": "default",
+          "width": 3150,
+          "height": 2100,
+          "size": "expanded",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/meshcore-components-browserconnectunpluggedpreview__ideal__default__expanded",
+          "previewId": "module_3a6d657368636f72652d636f6d706f6e656e7473__module_6d657368636f72652d636f6d706f6e656e7473__ee.schimke.meshcore.components.ui.UsbConnectPanelPreviewsKt.BrowserConnectUnpluggedPreview_Browser_connect___unplugged",
+          "previewParams": {
+            "showBackground": true
+          },
+          "density": 2.625
+        },
+        {
+          "variant": "ideal",
+          "path": "images/meshcore-components-browserconnectunpluggedpreview/ideal__default__dark__compact.png",
+          "state": "default",
+          "width": 1024,
+          "height": 2048,
+          "theme": "dark",
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/meshcore-components-browserconnectunpluggedpreview__ideal__default__dark__compact",
+          "previewId": "module_3a6d657368636f72652d636f6d706f6e656e7473__module_6d657368636f72652d636f6d706f6e656e7473__ee.schimke.meshcore.components.ui.UsbConnectPanelPreviewsKt.BrowserConnectUnpluggedPreview_Browser_connect___unplugged__narrow_dark",
+          "previewParams": {
+            "uiMode": 32,
+            "showBackground": true
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 63,
+              "y": 629,
+              "width": 475,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 63,
+            "y": 629,
+            "width": 475,
+            "height": 105
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 1020,
+              "y": 914,
+              "width": 187,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 1020,
+            "y": 914,
+            "width": 187,
+            "height": 105
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 1228,
+              "y": 914,
+              "width": 284,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 1228,
+            "y": 914,
+            "width": 284,
+            "height": 105
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 1020,
+              "y": 1124,
+              "width": 187,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 1020,
+            "y": 1124,
+            "width": 187,
+            "height": 105
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 1228,
+              "y": 1124,
+              "width": 284,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 1228,
+            "y": 1124,
+            "width": 284,
+            "height": 105
+          }
+        }
+      ],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 0,
+            "y": 168,
+            "width": 3150,
+            "height": 1932
+          },
+          "padding": {
+            "start": 24,
+            "top": 24,
+            "end": 24,
+            "bottom": 24
+          },
+          "gap": 16
+        },
+        {
+          "bounds": {
+            "x": 63,
+            "y": 629,
+            "width": 475,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 63,
+            "y": 882,
+            "width": 1470,
+            "height": 168
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 1020,
+            "y": 914,
+            "width": 187,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 1228,
+            "y": 914,
+            "width": 284,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 63,
+            "y": 1092,
+            "width": 1470,
+            "height": 168
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 1020,
+            "y": 1124,
+            "width": 187,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 1228,
+            "y": 1124,
+            "width": 284,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 43,
+            "y": 47,
+            "width": 303,
+            "height": 73
+          },
+          "padding": {
+            "start": 4,
+            "top": 0,
+            "end": 4,
+            "bottom": 0
+          }
+        }
+      ],
+      "section": ":meshcore-components",
+      "group": "Previews",
+      "caption": "Browser connect — unplugged",
+      "wireframe": "wireframes/meshcore-components-browserconnectunpluggedpreview.svg",
+      "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/UsbConnectPanelPreviews.kt",
+      "sourceModule": ":meshcore-components",
+      "bodyLine": 57,
+      "sourceDirectory": "meshcore-components",
+      "sourceFunction": "BrowserConnectUnpluggedPreview",
+      "parameters": [
+        {
+          "name": "supported",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "error",
+          "type": "String?",
+          "hasDefault": true
+        },
+        {
+          "name": "radios",
+          "type": "List<UsbRadio>",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "meshcore-components/BrowserConnectUnsupportedPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/meshcore-components-browserconnectunsupportedpreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 1024,
+          "height": 2048,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/meshcore-mobile/p/meshcore-components-browserconnectunsupportedpreview__ideal__default__compact",
+          "previewId": "module_3a6d657368636f72652d636f6d706f6e656e7473__module_6d657368636f72652d636f6d706f6e656e7473__ee.schimke.meshcore.components.ui.UsbConnectPanelPreviewsKt.BrowserConnectUnsupportedPreview_Browser_connect___unsupported",
+          "previewParams": {
+            "showBackground": true
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 63,
+              "y": 730,
+              "width": 475,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 63,
+            "y": 730,
+            "width": 475,
+            "height": 105
+          }
+        }
+      ],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 0,
+            "y": 168,
+            "width": 1024,
+            "height": 1880
+          },
+          "padding": {
+            "start": 24,
+            "top": 24,
+            "end": 24,
+            "bottom": 24
+          },
+          "gap": 16
+        },
+        {
+          "bounds": {
+            "x": 63,
+            "y": 730,
+            "width": 475,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 43,
+            "y": 47,
+            "width": 303,
+            "height": 73
+          },
+          "padding": {
+            "start": 4,
+            "top": 0,
+            "end": 4,
+            "bottom": 0
+          }
+        }
+      ],
+      "section": ":meshcore-components",
+      "group": "Previews",
+      "caption": "Browser connect — unsupported",
+      "wireframe": "wireframes/meshcore-components-browserconnectunsupportedpreview.svg",
+      "sourceFile": "src/commonMain/kotlin/ee/schimke/meshcore/components/ui/UsbConnectPanelPreviews.kt",
+      "sourceModule": ":meshcore-components",
+      "bodyLine": 70,
+      "sourceDirectory": "meshcore-components",
+      "sourceFunction": "BrowserConnectUnsupportedPreview",
+      "parameters": [
+        {
+          "name": "supported",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "error",
+          "type": "String?",
+          "hasDefault": true
+        },
+        {
+          "name": "radios",
+          "type": "List<UsbRadio>",
+          "hasDefault": true
         }
       ]
     },
@@ -16507,26 +18807,6 @@
           "detail": {
             "role": "button",
             "bounds": {
-              "x": 63,
-              "y": 100,
-              "width": 354,
-              "height": 196
-            }
-          },
-          "bounds": {
-            "x": 63,
-            "y": 100,
-            "width": 354,
-            "height": 196
-          }
-        },
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
               "x": 647,
               "y": 146,
               "width": 19,
@@ -16607,26 +18887,6 @@
           "detail": {
             "role": "button",
             "bounds": {
-              "x": 63,
-              "y": 550,
-              "width": 354,
-              "height": 168
-            }
-          },
-          "bounds": {
-            "x": 63,
-            "y": 550,
-            "width": 354,
-            "height": 168
-          }
-        },
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
               "x": 1041,
               "y": 603,
               "width": 63,
@@ -16659,26 +18919,6 @@
             "width": 137,
             "height": 137
           }
-        },
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 895,
-              "y": 986,
-              "width": 354,
-              "height": 168
-            }
-          },
-          "bounds": {
-            "x": 895,
-            "y": 986,
-            "width": 354,
-            "height": 168
-          }
         }
       ],
       "redlines": [
@@ -16699,12 +18939,11 @@
         },
         {
           "bounds": {
-            "x": 63,
-            "y": 100,
-            "width": 354,
-            "height": 196
+            "x": 95,
+            "y": 132,
+            "width": 290,
+            "height": 132
           },
-          "role": "Button",
           "padding": {
             "start": 12,
             "top": 12,
@@ -16774,12 +19013,11 @@
         },
         {
           "bounds": {
-            "x": 63,
-            "y": 550,
-            "width": 354,
-            "height": 168
+            "x": 95,
+            "y": 582,
+            "width": 290,
+            "height": 104
           },
-          "role": "Button",
           "padding": {
             "start": 12,
             "top": 12,
@@ -16789,12 +19027,11 @@
         },
         {
           "bounds": {
-            "x": 895,
-            "y": 986,
-            "width": 354,
-            "height": 168
+            "x": 927,
+            "y": 1018,
+            "width": 290,
+            "height": 104
           },
-          "role": "Button",
           "padding": {
             "start": 12,
             "top": 12,
@@ -17854,8 +20091,8 @@
     "androidx.compose.material3:material3",
     "ee.schimke.meshcore:meshcore-components (MeshcoreTheme)"
   ],
-  "renderer": "compose-preview 2.86.0",
-  "generatedAt": "2026-11-07T15:47:49.602Z",
+  "renderer": "compose-preview 2.113.4",
+  "generatedAt": "2026-12-27T10:16:16.732Z",
   "display": {
     "hero": "Device/Populated"
   },
@@ -17902,14 +20139,14 @@
   "componentsFile": "ui-builder/components.json",
   "source": {
     "repo": "yschimke/meshcore-mobile",
-    "ref": "e6847b73f3754b3b729713295515db12d5d02148",
+    "ref": "80aeede35f89642232bc70ce7d64e1e573bec846",
     "module": ""
   },
   "uiBuilderFile": "ui-builder.json",
   "uiBuilderRuntime": {
     "path": "ui-builder/runtime.zip",
-    "runtimeId": "meshcore-mobile-p2-3959b5b60086f282",
+    "runtimeId": "meshcore-mobile-p2-49bd6f38edff7d9b",
     "protocolVersion": 2,
-    "integritySha256": "3959b5b60086f28283c78d2f2fe1c40dd089fe062bdd3620d1c6f3fbbbc41c97"
+    "integritySha256": "49bd6f38edff7d9b4b0d993180b1b45d641d65babb42bb2c6a3e08a6f67d2b27"
   }
 }

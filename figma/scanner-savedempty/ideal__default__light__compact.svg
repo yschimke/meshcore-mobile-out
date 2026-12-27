@@ -16,9 +16,9 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
       <rect x="0" y="0" width="1076" height="2396" fill="#F4FBF8"/>
-      <g id="ReusableComposeNode">
+      <g id="SubcomposeLayout">
         <g id="Column">
           <g id="Box">
             <rect x="0" y="168" width="1076" height="189" fill="#F4FBF8"/>
@@ -35,10 +35,10 @@
               </g>
               <g id="TabKt">
                 <g id="Empty">
-                  <text x="773" y="314.92" font-size="36.75" font-family="Space Grotesk" font-weight="700" letter-spacing="1.05" fill="#006A60">BLE</text>
+                  <text x="716" y="314.92" font-size="36.75" font-family="Space Grotesk" font-weight="700" letter-spacing="1.05" fill="#006A60">Bluetooth</text>
                 </g>
                 <g id="BoxKt" data-material-icon="bluetooth" data-material-icon-style="Rounded" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsround/bluetooth/v1/24px.svg">
-                  <g transform="translate(780 206) scale(2.2 2.2)">
+                  <g transform="translate(781 206) scale(2.2 2.2)">
                     <use href="#material-icon-materialiconsround-bluetooth" xlink:href="#material-icon-materialiconsround-bluetooth"/>
                   </g>
                 </g>
@@ -65,12 +65,20 @@
               <text x="352" y="632.92" font-size="36.75" font-family="Space Grotesk" font-weight="500" letter-spacing="0.26" fill="#161D1B">No saved devices yet</text>
             </g>
             <g id="Empty">
-              <text font-size="31.5" font-family="Space Grotesk" font-weight="400" letter-spacing="1.05" fill="#3F4946"><tspan x="42" y="672" textLength="977" lengthAdjust="spacing">Connect once from the BLE, USB or TCP tab and it will appear</tspan><tspan x="42" y="714" textLength="78" lengthAdjust="spacing">here.</tspan></text>
+              <text x="538" y="672.86" font-size="31.5" font-family="Space Grotesk" font-weight="400" letter-spacing="1.05" text-anchor="middle" fill="#3F4946">Connect to a radio once and it will appear here.</text>
+            </g>
+            <g id="Spacer">
+            </g>
+            <g id="Box">
+              <rect x="368" y="734" width="341" height="105" rx="52.5" ry="52.5" fill="#006A60"/>
+              <g id="Empty">
+                <text x="431" y="798.92" font-size="36.75" font-family="Space Grotesk" font-weight="700" letter-spacing="1.05" fill="#FFFFFF">Find a radio</text>
+              </g>
             </g>
           </g>
         </g>
         <g id="Box">
-          <image href="ideal__default__light__compact.figma-raster/897.png" x="0" y="0" width="1076" height="168"/>
+          <image href="ideal__default__light__compact.figma-raster/935.png" x="0" y="0" width="1076" height="168"/>
           <g id="TopAppBar">
             <g id="Box">
             </g>

@@ -7,30 +7,30 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="42" y="42" width="808" height="705" rx="31.5" ry="31.5" fill="#1A211F"/>
-      <g id="ReusableComposeNode">
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode" data-material-icon="router" data-material-icon-style="Rounded" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsround/router/v1/24px.svg">
+      <g id="Column">
+        <g id="Row">
+          <g id="Box" data-material-icon="router" data-material-icon-style="Rounded" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsround/router/v1/24px.svg">
             <g transform="translate(84 84) scale(2.62 2.62)">
               <use href="#material-icon-materialiconsround-router" xlink:href="#material-icon-materialiconsround-router"/>
             </g>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Spacer">
           </g>
-          <g id="ReusableComposeNode">
+          <g id="BasicText">
             <text x="168" y="130.92" font-size="36.75" font-family="Space Grotesk" font-weight="500" letter-spacing="0.26" fill="#DDE4E1">Companion over TCP</text>
           </g>
         </g>
-        <g id="ReusableComposeNode">
-          <image href="ideal__default__dark__compact.figma-raster/451.png" x="84" y="200" width="724" height="147"/>
+        <g id="CutoutTextFieldLayout">
+          <image href="ideal__default__dark__compact.figma-raster/516.png" x="84" y="200" width="724" height="147"/>
         </g>
-        <g id="ReusableComposeNode">
-          <image href="ideal__default__dark__compact.figma-raster/461.png" x="84" y="400" width="724" height="147"/>
+        <g id="CutoutTextFieldLayout">
+          <image href="ideal__default__dark__compact.figma-raster/526.png" x="84" y="400" width="724" height="147"/>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="Box">
           <rect x="84" y="590" width="724" height="105" rx="52.5" ry="52.5" fill="#53DBC9"/>
-          <g id="ReusableComposeNode">
+          <g id="BasicText">
             <text x="369" y="654.92" font-size="36.75" font-family="Space Grotesk" font-weight="700" letter-spacing="1.05" fill="#003731">Connect</text>
           </g>
         </g>

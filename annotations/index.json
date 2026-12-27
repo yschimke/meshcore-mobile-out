@@ -2475,10 +2475,10 @@
       {
         "kind": "layout",
         "bounds": {
-          "x": 62,
-          "y": 69,
-          "width": 749,
-          "height": 62
+          "x": 84,
+          "y": 50,
+          "width": 707,
+          "height": 59
         },
         "label": "≈gap 39px",
         "role": "ReusableComposeNode",
@@ -2491,10 +2491,10 @@
       {
         "kind": "layout",
         "bounds": {
-          "x": 47,
-          "y": 158,
-          "width": 713,
-          "height": 166
+          "x": 69,
+          "y": 134,
+          "width": 673,
+          "height": 157
         },
         "label": "≈gap 9px",
         "role": "Group",
@@ -2507,10 +2507,10 @@
       {
         "kind": "typography",
         "bounds": {
-          "x": 140,
-          "y": 75,
-          "width": 671,
-          "height": 57
+          "x": 157,
+          "y": 56,
+          "width": 634,
+          "height": 53
         },
         "label": "text 42px/50.8",
         "role": "Bluetooth permission needed",
@@ -2526,10 +2526,10 @@
       {
         "kind": "typography",
         "bounds": {
-          "x": 47,
-          "y": 158,
-          "width": 713,
-          "height": 49
+          "x": 69,
+          "y": 134,
+          "width": 673,
+          "height": 46
         },
         "label": "text 36.8px/44.5",
         "role": "MeshCore needs the Nearby devices",
@@ -2545,10 +2545,10 @@
       {
         "kind": "typography",
         "bounds": {
-          "x": 47,
-          "y": 217,
-          "width": 653,
-          "height": 49
+          "x": 69,
+          "y": 190,
+          "width": 617,
+          "height": 46
         },
         "label": "text 36.8px/44.5",
         "role": "permission to scan for radios over",
@@ -2564,10 +2564,10 @@
       {
         "kind": "typography",
         "bounds": {
-          "x": 47,
-          "y": 276,
-          "width": 256,
-          "height": 49
+          "x": 69,
+          "y": 245,
+          "width": 242,
+          "height": 46
         },
         "label": "text 36.8px/44.5",
         "role": "Bluetooth LE.",
@@ -2583,10 +2583,10 @@
       {
         "kind": "typography",
         "bounds": {
-          "x": 47,
-          "y": 355,
-          "width": 540,
-          "height": 42
+          "x": 69,
+          "y": 320,
+          "width": 510,
+          "height": 40
         },
         "label": "text 31.5px/38.1",
         "role": "Still missing: BLUETOOTH_SCAN",
@@ -2602,10 +2602,10 @@
       {
         "kind": "typography",
         "bounds": {
-          "x": 116,
-          "y": 469,
-          "width": 185,
-          "height": 49
+          "x": 135,
+          "y": 427,
+          "width": 175,
+          "height": 46
         },
         "label": "text 36.8px/44.5",
         "role": "Try again",
@@ -6759,7 +6759,7 @@
         "kind": "layout",
         "bounds": {
           "x": 0,
-          "y": 282,
+          "y": 261,
           "width": 1050,
           "height": 91
         },
@@ -6775,7 +6775,7 @@
         "kind": "typography",
         "bounds": {
           "x": 353,
-          "y": 239,
+          "y": 218,
           "width": 425,
           "height": 50
         },
@@ -6794,7 +6794,7 @@
         "kind": "typography",
         "bounds": {
           "x": 0,
-          "y": 282,
+          "y": 261,
           "width": 1050,
           "height": 43
         },
@@ -6813,7 +6813,7 @@
         "kind": "typography",
         "bounds": {
           "x": 0,
-          "y": 330,
+          "y": 309,
           "width": 87,
           "height": 43
         },

@@ -22,9 +22,9 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="1076" height="2396" fill="#F4FBF8"/>
-      <g id="ReusableComposeNode">
+      <g id="SubcomposeLayout">
         <g id="Column">
           <g id="Box">
             <rect x="0" y="168" width="1076" height="189" fill="#F4FBF8"/>
@@ -41,7 +41,7 @@
               </g>
               <g id="TabKt">
                 <g id="Empty">
-                  <text x="370" y="314.92" font-size="36.75" font-family="Space Grotesk" font-weight="700" letter-spacing="1.05" fill="#006A60">BLE</text>
+                  <text x="312" y="314.92" font-size="36.75" font-family="Space Grotesk" font-weight="700" letter-spacing="1.05" fill="#006A60">Bluetooth</text>
                 </g>
                 <g id="BoxKt" data-material-icon="bluetooth" data-material-icon-style="Rounded" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsround/bluetooth/v1/24px.svg">
                   <g transform="translate(377 206) scale(2.2 2.2)">
@@ -95,10 +95,10 @@
                 </g>
               </g>
               <g id="OutlinedTextField">
-                <image href="ideal__default__light__compact.figma-raster/500.png" x="84" y="557" width="908" height="147"/>
+                <image href="ideal__default__light__compact.figma-raster/711.png" x="84" y="557" width="908" height="147"/>
               </g>
               <g id="OutlinedTextField">
-                <image href="ideal__default__light__compact.figma-raster/510.png" x="84" y="757" width="908" height="147"/>
+                <image href="ideal__default__light__compact.figma-raster/721.png" x="84" y="757" width="908" height="147"/>
               </g>
               <g id="Box">
                 <rect x="84" y="947" width="908" height="105" rx="52.5" ry="52.5" fill="#006A60"/>
@@ -110,7 +110,7 @@
           </g>
         </g>
         <g id="Box">
-          <image href="ideal__default__light__compact.figma-raster/445.png" x="0" y="0" width="1076" height="168"/>
+          <image href="ideal__default__light__compact.figma-raster/654.png" x="0" y="0" width="1076" height="168"/>
           <g id="TopAppBar">
             <g id="Box">
             </g>

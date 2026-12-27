@@ -14,100 +14,100 @@
       <g id="Box">
           <rect x="0" y="0" width="1078" height="2399" fill="#1C1B1F"/>
         <g id="Box">
-            <rect x="0" y="0" width="1078" height="2399" fill="#141218"/>
+            <rect x="0" y="0" width="1078" height="2399" fill="#0E1513"/>
           <g id="LayoutNodeSubcompositionsState">
             <g id="Column">
               <g id="LayoutNodeSubcompositionsState">
                 <g id="Box">
-                  <path d="M464.5,709 H1014.5 A31.5,31.5 0 0 1 1046,740.5 V832.5 A10.5,10.5 0 0 1 1035.5,843 H464.5 A31.5,31.5 0 0 1 433,811.5 V740.5 A31.5,31.5 0 0 1 464.5,709 Z" fill="#005048"/>
+                  <path d="M464.5,714 H1014.5 A31.5,31.5 0 0 1 1046,745.5 V837.5 A10.5,10.5 0 0 1 1035.5,848 H464.5 A31.5,31.5 0 0 1 433,816.5 V745.5 A31.5,31.5 0 0 1 464.5,714 Z" fill="#005048"/>
                   <g id="Column">
                     <g id="Empty">
-                      <text x="465" y="768.92" font-size="36.75" font-family="Space Grotesk" font-weight="400" letter-spacing="0.66" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 400.0" fill="#74F8E5">broadcasting weather update</text>
+                      <text x="465" y="773.92" font-size="36.75" font-family="Space Grotesk" font-weight="400" letter-spacing="0.66" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 400.0" fill="#74F8E5">broadcasting weather update</text>
                     </g>
                     <g id="Row">
                       <g id="Empty">
-                        <text x="465" y="815.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#74F8E5" fill-opacity="0.54">14/11 22:13</text>
+                        <text x="465" y="820.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#74F8E5" fill-opacity="0.74">14/11 22:13</text>
                       </g>
                       <g id="Empty">
-                        <text x="646" y="815.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#74F8E5" fill-opacity="0.54">·</text>
+                        <text x="646" y="820.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#74F8E5" fill-opacity="0.74">·</text>
                       </g>
                       <g id="Empty">
-                        <text x="670" y="815.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#74F8E5" fill-opacity="0.54">Sending…</text>
+                        <text x="670" y="820.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#74F8E5" fill-opacity="0.74">Sending…</text>
                       </g>
                     </g>
                   </g>
                 </g>
                 <g id="Box">
-                  <path d="M547.5,564 H1014.5 A31.5,31.5 0 0 1 1046,595.5 V687.5 A10.5,10.5 0 0 1 1035.5,698 H547.5 A31.5,31.5 0 0 1 516,666.5 V595.5 A31.5,31.5 0 0 1 547.5,564 Z" fill="#005048"/>
+                  <path d="M547.5,569 H1014.5 A31.5,31.5 0 0 1 1046,600.5 V692.5 A10.5,10.5 0 0 1 1035.5,703 H547.5 A31.5,31.5 0 0 1 516,671.5 V600.5 A31.5,31.5 0 0 1 547.5,569 Z" fill="#005048"/>
                   <g id="Column">
                     <g id="Empty">
-                      <text x="548" y="623.92" font-size="36.75" font-family="Space Grotesk" font-weight="400" letter-spacing="0.66" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 400.0" fill="#74F8E5">copy — net looks healthy</text>
+                      <text x="548" y="628.92" font-size="36.75" font-family="Space Grotesk" font-weight="400" letter-spacing="0.66" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 400.0" fill="#74F8E5">copy — net looks healthy</text>
                     </g>
                     <g id="Row">
                       <g id="Empty">
-                        <text x="548" y="670.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#74F8E5" fill-opacity="0.54">14/11 22:08</text>
+                        <text x="548" y="675.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#74F8E5" fill-opacity="0.74">14/11 22:08</text>
                       </g>
                       <g id="Empty">
-                        <text x="734" y="670.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#74F8E5" fill-opacity="0.54">·</text>
+                        <text x="734" y="675.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#74F8E5" fill-opacity="0.74">·</text>
                       </g>
                       <g id="Empty">
-                        <text x="758" y="670.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#74F8E5" fill-opacity="0.54">Delivered</text>
+                        <text x="758" y="675.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#74F8E5" fill-opacity="0.74">Delivered</text>
                       </g>
                     </g>
                   </g>
                 </g>
                 <g id="Box">
-                  <path d="M63.5,374 H888.5 A31.5,31.5 0 0 1 920,405.5 V521.5 A31.5,31.5 0 0 1 888.5,553 H42.5 A10.5,10.5 0 0 1 32,542.5 V405.5 A31.5,31.5 0 0 1 63.5,374 Z" fill="#242B29"/>
+                  <path d="M63.5,379 H888.5 A31.5,31.5 0 0 1 920,410.5 V526.5 A31.5,31.5 0 0 1 888.5,558 H42.5 A10.5,10.5 0 0 1 32,547.5 V410.5 A31.5,31.5 0 0 1 63.5,379 Z" fill="#242B29"/>
                   <g id="Column">
                     <g id="Row">
                       <g id="Empty">
-                        <text x="64" y="426.86" font-size="31.5" font-family="Space Grotesk" font-weight="600" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 600.0" fill="#53DBC9">bob-repeater</text>
+                        <text x="64" y="431.86" font-size="31.5" font-family="Space Grotesk" font-weight="600" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 600.0" fill="#53DBC9">bob-repeater</text>
                       </g>
                       <g id="Spacer">
                       </g>
                       <g id="Empty">
-                        <text x="305" y="427.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#DDE4E1" fill-opacity="0.54">SNR 3</text>
+                        <text x="305" y="432.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#DDE4E1" fill-opacity="0.74">SNR 3</text>
                       </g>
                     </g>
                     <g id="Empty">
-                      <text x="64" y="478.92" font-size="36.75" font-family="Space Grotesk" font-weight="400" letter-spacing="0.66" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 400.0" fill="#DDE4E1">I've got line of sight, relaying</text>
+                      <text x="64" y="483.92" font-size="36.75" font-family="Space Grotesk" font-weight="400" letter-spacing="0.66" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 400.0" fill="#DDE4E1">I've got line of sight, relaying</text>
                     </g>
                     <g id="Empty">
-                      <text x="64" y="525.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#DDE4E1" fill-opacity="0.54">14/11 21:55</text>
+                      <text x="64" y="530.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#DDE4E1" fill-opacity="0.74">14/11 21:55</text>
                     </g>
                   </g>
                 </g>
                 <g id="Box">
-                  <path d="M63.5,184 H888.5 A31.5,31.5 0 0 1 920,215.5 V331.5 A31.5,31.5 0 0 1 888.5,363 H42.5 A10.5,10.5 0 0 1 32,352.5 V215.5 A31.5,31.5 0 0 1 63.5,184 Z" fill="#242B29"/>
+                  <path d="M63.5,189 H888.5 A31.5,31.5 0 0 1 920,220.5 V336.5 A31.5,31.5 0 0 1 888.5,368 H42.5 A10.5,10.5 0 0 1 32,357.5 V220.5 A31.5,31.5 0 0 1 63.5,189 Z" fill="#242B29"/>
                   <g id="Column">
                     <g id="Row">
                       <g id="Empty">
-                        <text x="64" y="236.86" font-size="31.5" font-family="Space Grotesk" font-weight="600" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 600.0" fill="#53DBC9">alice</text>
+                        <text x="64" y="241.86" font-size="31.5" font-family="Space Grotesk" font-weight="600" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 600.0" fill="#53DBC9">alice</text>
                       </g>
                       <g id="Spacer">
                       </g>
                       <g id="Empty">
-                        <text x="164" y="237.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#DDE4E1" fill-opacity="0.54">SNR 7</text>
+                        <text x="164" y="242.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#DDE4E1" fill-opacity="0.74">SNR 7</text>
                       </g>
                     </g>
                     <g id="Empty">
-                      <text x="64" y="288.92" font-size="36.75" font-family="Space Grotesk" font-weight="400" letter-spacing="0.66" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 400.0" fill="#DDE4E1">anyone near the north ridge?</text>
+                      <text x="64" y="293.92" font-size="36.75" font-family="Space Grotesk" font-weight="400" letter-spacing="0.66" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 400.0" fill="#DDE4E1">anyone near the north ridge?</text>
                     </g>
                     <g id="Empty">
-                      <text x="64" y="335.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#DDE4E1" fill-opacity="0.54">14/11 21:53</text>
+                      <text x="64" y="340.96" font-size="28.88" font-family="Space Grotesk" font-weight="700" letter-spacing="1.31" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 700.0" fill="#DDE4E1" fill-opacity="0.74">14/11 21:53</text>
                     </g>
                   </g>
                 </g>
               </g>
               <g id="Row">
                 <g id="OutlinedTextField">
-                  <image href="ideal__default__dark__compact.figma-raster/592.png" x="21" y="2226" width="889" height="152"/>
+                  <image href="ideal__default__dark__compact.figma-raster/632.png" x="21" y="2231" width="889" height="147"/>
                 </g>
                 <g id="Spacer">
                 </g>
                 <g id="Box">
                   <g id="BoxKt" data-material-icon="send" data-material-icon-style="Rounded" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsround/send/v1/24px.svg" data-material-icon-auto-mirrored="true">
-                    <g transform="translate(963 2271) scale(2.62 2.62)">
+                    <g transform="translate(963 2274) scale(2.62 2.62)">
                       <use href="#material-icon-materialiconsround-send" xlink:href="#material-icon-materialiconsround-send"/>
                     </g>
                   </g>
@@ -115,7 +115,7 @@
               </g>
             </g>
             <g id="Box">
-              <image href="ideal__default__dark__compact.figma-raster/572.png" x="0" y="0" width="1078" height="168"/>
+              <image href="ideal__default__dark__compact.figma-raster/612.png" x="0" y="0" width="1078" height="168"/>
               <g id="TopAppBar">
                 <g id="Box">
                   <g id="BoxKt" data-material-icon="arrow_back" data-material-icon-style="Rounded" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsround/arrow_back/v1/24px.svg" data-material-icon-auto-mirrored="true">

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="893" height="431" viewBox="0 0 893 431" text-rendering="geometricPrecision" font-family="sans-serif">
+<defs>
+  <g id="material-icon-materialiconsround-send">
+    <path d="M3.4 20.4 l17.45 -7.48 c 0.81 -0.35 0.81 -1.49 0 -1.84 L3.4 3.6 c -0.66 -0.29 -1.39 0.2 -1.39 0.91 L2 9.12 c 0 0.5 0.37 0.93 0.87 0.99 L17 12 L2.87 13.88 c -0.5 0.07 -0.87 0.5 -0.87 1 l0.01 4.61 c 0 0.71 0.73 1.2 1.39 0.91 Z" fill="#BEC9C5"/>
+  </g>
+</defs>
+<g transform="translate(0, 0)">
+  <g id="Root">
+    <g id="Row">
+      <g id="CutoutTextFieldLayout">
+        <image href="ideal__default__dark__compact.figma-raster/312.png" x="21" y="21" width="703" height="389"/>
+      </g>
+      <g id="Spacer">
+      </g>
+      <g id="Box">
+        <g id="Box" data-material-icon="send" data-material-icon-style="Rounded" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsround/send/v1/24px.svg" data-material-icon-auto-mirrored="true">
+          <g transform="translate(777 185) scale(2.62 2.62)">
+            <use href="#material-icon-materialiconsround-send" xlink:href="#material-icon-materialiconsround-send"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</g>
+</svg>
