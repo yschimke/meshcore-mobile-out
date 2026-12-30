@@ -20092,7 +20092,7 @@
     "ee.schimke.meshcore:meshcore-components (MeshcoreTheme)"
   ],
   "renderer": "compose-preview 2.113.4",
-  "generatedAt": "2026-12-28T08:11:51.907Z",
+  "generatedAt": "2026-12-30T02:52:34.976Z",
   "display": {
     "hero": "Device/Populated"
   },
@@ -20139,7 +20139,7 @@
   "componentsFile": "ui-builder/components.json",
   "source": {
     "repo": "yschimke/meshcore-mobile",
-    "ref": "b8e68b7e89a051882b1b7f4a5c7f82998415d102",
+    "ref": "0fe5c4b745983f561b47a12a80d465777fb62e46",
     "module": ""
   },
   "uiBuilderFile": "ui-builder.json",
