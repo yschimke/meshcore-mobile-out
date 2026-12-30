@@ -26,6 +26,15 @@
     "sha256": "6c5e1fd63ea4b542571446a4804a9c7d96a5cf89a92e2ba35a7d4b60b435e13c",
     "shape": null
   },
+  "app::drawable/ic_launcher_monochrome::renders/resources/drawable/ic_launcher_monochrome_xhdpi.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/drawable/ic_launcher_monochrome_xhdpi.png",
+    "resourceId": "drawable/ic_launcher_monochrome",
+    "resourceType": "VECTOR",
+    "sha256": "1e61edd5ca2d46312dc637412699a7b1c7f3cf898d98b469e0257112637cf872",
+    "shape": null
+  },
   "app::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_LEGACY.png": {
     "module": "app",
     "qualifiers": "xhdpi",
@@ -44,6 +53,24 @@
     "sha256": "2686fd532f990109dcb2bf78a62006349547d608aa3e622ada2e60b37c58cdcf",
     "shape": "CIRCLE"
   },
+  "app::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_circle_themed-dark.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_circle_themed-dark.png",
+    "resourceId": "mipmap/ic_launcher",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "463b21ad6b0384156536e0b4ecee60599bd62b1dc7b22a480266b67a1be654e6",
+    "shape": "CIRCLE"
+  },
+  "app::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_circle_themed-light.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_circle_themed-light.png",
+    "resourceId": "mipmap/ic_launcher",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "6d7440ca11f6c7022bf74d28de010ac415feb39a2c44d4fe5ed0835af0effe43",
+    "shape": "CIRCLE"
+  },
   "app::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_rounded_square.png": {
     "module": "app",
     "qualifiers": "xhdpi",
@@ -51,6 +78,24 @@
     "resourceId": "mipmap/ic_launcher",
     "resourceType": "ADAPTIVE_ICON",
     "sha256": "00f37ab0638b32d9708afc022497b286bf2ee6eca42dbf79e35615b9b4451304",
+    "shape": "ROUNDED_SQUARE"
+  },
+  "app::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_rounded_square_themed-dark.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_rounded_square_themed-dark.png",
+    "resourceId": "mipmap/ic_launcher",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "0ec2899d7273ef61c18e82951ea5d00b1cedab0c66dddb2eb6dae25b3dbee87c",
+    "shape": "ROUNDED_SQUARE"
+  },
+  "app::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_rounded_square_themed-light.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_rounded_square_themed-light.png",
+    "resourceId": "mipmap/ic_launcher",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "1418b8da1652655c172f38bf57b7dc2578b4a08525ee6e6e504b227a0794909e",
     "shape": "ROUNDED_SQUARE"
   },
   "app::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_square.png": {
@@ -62,6 +107,24 @@
     "sha256": "3a80f13d62b0f6adbdc1cf88cbf4632f00b9e2f054e94078f13e4ddb54a0e4d9",
     "shape": "SQUARE"
   },
+  "app::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_square_themed-dark.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_square_themed-dark.png",
+    "resourceId": "mipmap/ic_launcher",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "058f8f4bb75b0465c7a766526859bfd4a9e4c795d53b38a0f34f9b6ea3789497",
+    "shape": "SQUARE"
+  },
+  "app::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_square_themed-light.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_square_themed-light.png",
+    "resourceId": "mipmap/ic_launcher",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "8bbe0fc0fc4234665608ee45245cd8fbfc9f77b0cad7bd7ce70a8728af1ba9f9",
+    "shape": "SQUARE"
+  },
   "app::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle.png": {
     "module": "app",
     "qualifiers": "xhdpi",
@@ -69,6 +132,24 @@
     "resourceId": "mipmap/ic_launcher",
     "resourceType": "ADAPTIVE_ICON",
     "sha256": "8b03c0626a98c82643eedf04569e73b5b7674355dc00efd0869b6209365e27b7",
+    "shape": "SQUIRCLE"
+  },
+  "app::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle_themed-dark.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle_themed-dark.png",
+    "resourceId": "mipmap/ic_launcher",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "8891ad29d62ea92cd7c47931a3d00d73c688c5e46926b27f89bf8d4f0ec60bbd",
+    "shape": "SQUIRCLE"
+  },
+  "app::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle_themed-light.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle_themed-light.png",
+    "resourceId": "mipmap/ic_launcher",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "1a20021a358954283979b0cfe5947b76726087f3f7e03b1d6e18bddb8673f808",
     "shape": "SQUIRCLE"
   },
   "app::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_LEGACY.png": {
@@ -89,6 +170,24 @@
     "sha256": "2686fd532f990109dcb2bf78a62006349547d608aa3e622ada2e60b37c58cdcf",
     "shape": "CIRCLE"
   },
+  "app::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_circle_themed-dark.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_round_xhdpi_SHAPE_circle_themed-dark.png",
+    "resourceId": "mipmap/ic_launcher_round",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "463b21ad6b0384156536e0b4ecee60599bd62b1dc7b22a480266b67a1be654e6",
+    "shape": "CIRCLE"
+  },
+  "app::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_circle_themed-light.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_round_xhdpi_SHAPE_circle_themed-light.png",
+    "resourceId": "mipmap/ic_launcher_round",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "6d7440ca11f6c7022bf74d28de010ac415feb39a2c44d4fe5ed0835af0effe43",
+    "shape": "CIRCLE"
+  },
   "app::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_rounded_square.png": {
     "module": "app",
     "qualifiers": "xhdpi",
@@ -96,6 +195,24 @@
     "resourceId": "mipmap/ic_launcher_round",
     "resourceType": "ADAPTIVE_ICON",
     "sha256": "00f37ab0638b32d9708afc022497b286bf2ee6eca42dbf79e35615b9b4451304",
+    "shape": "ROUNDED_SQUARE"
+  },
+  "app::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_rounded_square_themed-dark.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_round_xhdpi_SHAPE_rounded_square_themed-dark.png",
+    "resourceId": "mipmap/ic_launcher_round",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "0ec2899d7273ef61c18e82951ea5d00b1cedab0c66dddb2eb6dae25b3dbee87c",
+    "shape": "ROUNDED_SQUARE"
+  },
+  "app::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_rounded_square_themed-light.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_round_xhdpi_SHAPE_rounded_square_themed-light.png",
+    "resourceId": "mipmap/ic_launcher_round",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "1418b8da1652655c172f38bf57b7dc2578b4a08525ee6e6e504b227a0794909e",
     "shape": "ROUNDED_SQUARE"
   },
   "app::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_square.png": {
@@ -107,6 +224,24 @@
     "sha256": "3a80f13d62b0f6adbdc1cf88cbf4632f00b9e2f054e94078f13e4ddb54a0e4d9",
     "shape": "SQUARE"
   },
+  "app::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_square_themed-dark.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_round_xhdpi_SHAPE_square_themed-dark.png",
+    "resourceId": "mipmap/ic_launcher_round",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "058f8f4bb75b0465c7a766526859bfd4a9e4c795d53b38a0f34f9b6ea3789497",
+    "shape": "SQUARE"
+  },
+  "app::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_square_themed-light.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_round_xhdpi_SHAPE_square_themed-light.png",
+    "resourceId": "mipmap/ic_launcher_round",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "8bbe0fc0fc4234665608ee45245cd8fbfc9f77b0cad7bd7ce70a8728af1ba9f9",
+    "shape": "SQUARE"
+  },
   "app::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_squircle.png": {
     "module": "app",
     "qualifiers": "xhdpi",
@@ -114,6 +249,24 @@
     "resourceId": "mipmap/ic_launcher_round",
     "resourceType": "ADAPTIVE_ICON",
     "sha256": "8b03c0626a98c82643eedf04569e73b5b7674355dc00efd0869b6209365e27b7",
+    "shape": "SQUIRCLE"
+  },
+  "app::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_squircle_themed-dark.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_round_xhdpi_SHAPE_squircle_themed-dark.png",
+    "resourceId": "mipmap/ic_launcher_round",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "8891ad29d62ea92cd7c47931a3d00d73c688c5e46926b27f89bf8d4f0ec60bbd",
+    "shape": "SQUIRCLE"
+  },
+  "app::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_squircle_themed-light.png": {
+    "module": "app",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_round_xhdpi_SHAPE_squircle_themed-light.png",
+    "resourceId": "mipmap/ic_launcher_round",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "1a20021a358954283979b0cfe5947b76726087f3f7e03b1d6e18bddb8673f808",
     "shape": "SQUIRCLE"
   },
   "wear::drawable/ic_launcher_background::renders/resources/drawable/ic_launcher_background_xhdpi.png": {
@@ -132,6 +285,15 @@
     "resourceId": "drawable/ic_launcher_foreground",
     "resourceType": "VECTOR",
     "sha256": "22067884dbc43fcd657f18a65fe62788d9e8356c3e35c7d29c600268f3445837",
+    "shape": null
+  },
+  "wear::drawable/ic_launcher_monochrome::renders/resources/drawable/ic_launcher_monochrome_xhdpi.png": {
+    "module": "wear",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/drawable/ic_launcher_monochrome_xhdpi.png",
+    "resourceId": "drawable/ic_launcher_monochrome",
+    "resourceType": "VECTOR",
+    "sha256": "1e61edd5ca2d46312dc637412699a7b1c7f3cf898d98b469e0257112637cf872",
     "shape": null
   },
   "wear::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_LEGACY.png": {
@@ -158,7 +320,7 @@
     "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_circle_themed-dark.png",
     "resourceId": "mipmap/ic_launcher",
     "resourceType": "ADAPTIVE_ICON",
-    "sha256": "2d176ceb0697443181191277ee9f46f78a9d1bd1fc9fcb1cb65299a91b5f85dd",
+    "sha256": "26d6e87c7be79229b727708142d5b63815c56ad0be1c3855a2a4321e1a707d73",
     "shape": "CIRCLE"
   },
   "wear::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_circle_themed-light.png": {
@@ -167,7 +329,7 @@
     "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_circle_themed-light.png",
     "resourceId": "mipmap/ic_launcher",
     "resourceType": "ADAPTIVE_ICON",
-    "sha256": "d2e97832a52e2612ba4b0a8591387a7f872a3f44767e420e866bd7ca7b50f298",
+    "sha256": "1427fc25d956bbe69b42b9d3e3e926b8399bd00526022a66fc78551bf274cef0",
     "shape": "CIRCLE"
   },
   "wear::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_rounded_square.png": {
@@ -185,7 +347,7 @@
     "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_rounded_square_themed-dark.png",
     "resourceId": "mipmap/ic_launcher",
     "resourceType": "ADAPTIVE_ICON",
-    "sha256": "515f0eaf1852ac4f12a12b005673a89b80777ca4b19f3b3597e75b95a5107881",
+    "sha256": "774570242d29aced59fd89717054091de13cbd0eabacfcef6a5ae753d3e14cb9",
     "shape": "ROUNDED_SQUARE"
   },
   "wear::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_rounded_square_themed-light.png": {
@@ -194,7 +356,7 @@
     "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_rounded_square_themed-light.png",
     "resourceId": "mipmap/ic_launcher",
     "resourceType": "ADAPTIVE_ICON",
-    "sha256": "691981d8938d98b6302843ad8d570154943bea1630a73481c30277d295e9887b",
+    "sha256": "fdb6a762553fa1b29b467dfee550f69a5561f36b1c200cb86750505e980f7bc6",
     "shape": "ROUNDED_SQUARE"
   },
   "wear::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_square.png": {
@@ -212,7 +374,7 @@
     "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_square_themed-dark.png",
     "resourceId": "mipmap/ic_launcher",
     "resourceType": "ADAPTIVE_ICON",
-    "sha256": "a7c9e0d5a288b9bccc4221c591a0315c892183343a424b0bccdf6b39d4983eda",
+    "sha256": "b33f4f3d11528f971e322bd40c38a28cf9dbc5a4dd3fb6cc6d9e55e6ac3d05a2",
     "shape": "SQUARE"
   },
   "wear::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_square_themed-light.png": {
@@ -221,7 +383,7 @@
     "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_square_themed-light.png",
     "resourceId": "mipmap/ic_launcher",
     "resourceType": "ADAPTIVE_ICON",
-    "sha256": "c7045c634c172277ff384e8ed1ed96e1081c8ac1688e3cdab70e19f2164d8892",
+    "sha256": "a400c103f6f555d9e20477a66dd843bbc3651bdd6f7dc72d1cf0780efe6a1f50",
     "shape": "SQUARE"
   },
   "wear::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle.png": {
@@ -239,7 +401,7 @@
     "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle_themed-dark.png",
     "resourceId": "mipmap/ic_launcher",
     "resourceType": "ADAPTIVE_ICON",
-    "sha256": "71e2c34e58023480e2f8cd65d4445f8fb011a9e616ebdf458171bedf8c7307b0",
+    "sha256": "c66ced27c46ac7a095d0d1392afa450352e9bcc8e789fc69145c796f58d5c2f3",
     "shape": "SQUIRCLE"
   },
   "wear::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle_themed-light.png": {
@@ -248,7 +410,7 @@
     "renderBasename": "resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle_themed-light.png",
     "resourceId": "mipmap/ic_launcher",
     "resourceType": "ADAPTIVE_ICON",
-    "sha256": "d56e443959d47b7e670e3ee9eaa56142495ded24158a572f07631940326b41db",
+    "sha256": "dcfdc732cf14b2c365cfdb51705001caf1014f22f7d856ad9c56dbdf56f5d961",
     "shape": "SQUIRCLE"
   }
 }
